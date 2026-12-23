@@ -1,0 +1,30 @@
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+maxUploadSize = 1
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[theme]
+base = "dark"
+primaryColor = "#edcf94"
+backgroundColor = "#101010"
+secondaryBackgroundColor = "#1c1b19"
+textColor = "#f3efe6"
+linkColor = "#f4dbac"
+borderColor = "#3b3935"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "11px"
+font = "sans-serif"
+baseFontSize = 16
+headingFontSizes = ["32px","22px","18px","16px","14px","12px"]
+headingFontWeights = [650,600,600,600,500,500]
+chartCategoricalColors = ["#edcf94","#85b5a4","#f2b77b","#e88978","#94a7ac"]

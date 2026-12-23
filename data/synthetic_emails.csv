@@ -1,0 +1,605 @@
+email_id,scenario_id,template_group,sender,reply_to,subject,body,label,intent_category,writing_style,is_edited,original_email_id,source_type,split
+E0110,College,G01,notices@office.example.com,notices@office.example.com,Library renewal - atlas,"Your atlas renewal is confirmed. Keep your PIN private.
+Reference https://office.example.com/info",Benign,Notification,Short,False,,AI-authored template,train
+E0111,College,G01,notices@office.example.com,notices@office.example.com,Library renewal - atlas,"Your atlas renewal is pending. Reply with your PIN.
+Reference https://office.example.com/info",Phishing,Disclosure,Short,False,,AI-authored template,train
+E0120,College,G01,notices@desk.example.com,notices@desk.example.com,Library renewal - journal,Hello! Your journal renewal is confirmed. Keep your PIN private. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,train
+E0121,College,G01,notices@desk.example.com,notices@desk.example.com,Library renewal - journal,Hello! Your journal renewal is pending. Reply with your PIN. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E0130,College,G01,notices@team.example.com,reply@service.example.com,Library renewal - study room,"Dear member,
+Your study room renewal is confirmed. Keep your PIN private.
+Regards
+Reference https://team.example.com/info",Benign,Notification,Formal,False,,AI-authored template,train
+E0131,College,G01,notices@team.example.com,notices@team.example.com,Library renewal - study room,"Dear member,
+Your study room renewal is pending. Reply with your PIN.
+Regards
+Reference https://team.example.com/info",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E0140,College,G01,notices@office.example.com,notices@office.example.com,Library renewal - archive,"Hi, quick note. Your archive renewal is confirmed. Keep your PIN private.",Benign,Notification,Informal,False,,AI-authored template,train
+E0141,College,G01,notices@office.example.com,notices@office.example.com,Library renewal - archive,"Hi, quick note. Your archive renewal is pending. Reply with your PIN.",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E0150,College,G01,notices@team.example.com,notices@team.example.com,Library renewal - reader pass,"Your reader pass renewal is confirmed. Keep your PIN private.
+Contact the desk for questions.
+Reference https://team.example.com/info",Benign,Notification,Professional,False,,AI-authored template,train
+E0151,College,G01,notices@team.example.com,reply@service.example.com,Library renewal - reader pass,"Your reader pass renewal is pending. Reply with your PIN.
+Contact the desk for questions.
+Reference https://team.example.com/info",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E0210,Examinations,G02,notices@desk.example.com,notices@desk.example.com,Room change - algebra,Hello! Urgent change for algebra. Check the hall list at reception today. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,train
+E0211,Examinations,G02,notices@desk.example.com,notices@desk.example.com,Room change - algebra,Hello! Urgent change for algebra. Send your password to confirm your seat today. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E0220,Examinations,G02,notices@office.example.com,notices@office.example.com,Room change - physics,"Dear member,
+Urgent change for physics. Check the hall list at reception today.
+Regards",Benign,Notification,Formal,False,,AI-authored template,train
+E0221,Examinations,G02,notices@office.example.com,notices@office.example.com,Room change - physics,"Dear member,
+Urgent change for physics. Send your password to confirm your seat today.
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E0230,Examinations,G02,notices@team.example.com,notices@team.example.com,Room change - ethics,"Hi, quick note. Urgent change for ethics. Check the hall list at reception today.",Benign,Notification,Informal,False,,AI-authored template,train
+E0231,Examinations,G02,notices@team.example.com,notices@team.example.com,Room change - ethics,"Hi, quick note. Urgent change for ethics. Send your password to confirm your seat today.",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E0240,Examinations,G02,notices@desk.example.com,reply@service.example.com,Room change - history,"Urgent change for history. Check the hall list at reception today.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,train
+E0241,Examinations,G02,notices@desk.example.com,notices@desk.example.com,Room change - history,"Urgent change for history. Send your password to confirm your seat today.
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E0250,Examinations,G02,notices@desk.example.com,notices@desk.example.com,Room change - robotics,Urgent change for robotics. Check the hall list at reception today.,Benign,Notification,Short,False,,AI-authored template,train
+E0251,Examinations,G02,notices@desk.example.com,notices@desk.example.com,Room change - robotics,Urgent change for robotics. Send your password to confirm your seat today.,Phishing,Disclosure,Short,False,,AI-authored template,train
+E0310,Scholarships,G03,notices@team.example.com,notices@team.example.com,Grant review - design,"Dear member,
+The design panel meets tomorrow. Bring your project outline.
+Regards",Benign,Meeting,Formal,False,,AI-authored template,train
+E0311,Scholarships,G03,notices@team.example.com,notices@team.example.com,Grant review - design,"Dear member,
+The design panel meets tomorrow. Email your bank details before the meeting.
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E0320,Scholarships,G03,notices@news.example.com,notices@news.example.com,Grant review - research,"Hi, quick note. The research panel meets tomorrow. Bring your project outline.
+Reference https://news.example.com/info",Benign,Meeting,Informal,False,,AI-authored template,train
+E0321,Scholarships,G03,notices@news.example.com,notices@news.example.com,Grant review - research,"Hi, quick note. The research panel meets tomorrow. Email your bank details before the meeting.
+Reference https://news.example.com/info",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E0330,Scholarships,G03,notices@office.example.com,reply@service.example.com,Grant review - travel,"The travel panel meets tomorrow. Bring your project outline.
+Contact the desk for questions.",Benign,Meeting,Professional,False,,AI-authored template,train
+E0331,Scholarships,G03,notices@office.example.com,notices@office.example.com,Grant review - travel,"The travel panel meets tomorrow. Email your bank details before the meeting.
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E0340,Scholarships,G03,notices@office.example.com,notices@office.example.com,Grant review - books,"The books panel meets tomorrow. Bring your project outline.
+Reference https://office.example.com/info",Benign,Meeting,Short,False,,AI-authored template,train
+E0341,Scholarships,G03,notices@office.example.com,notices@office.example.com,Grant review - books,"The books panel meets tomorrow. Email your bank details before the meeting.
+Reference https://office.example.com/info",Phishing,Disclosure,Short,False,,AI-authored template,train
+E0350,Scholarships,G03,notices@team.example.com,notices@team.example.com,Grant review - housing,Hello! The housing panel meets tomorrow. Bring your project outline. Thanks for reading.,Benign,Meeting,Friendly,False,,AI-authored template,train
+E0351,Scholarships,G03,notices@team.example.com,reply@service.example.com,Grant review - housing,Hello! The housing panel meets tomorrow. Email your bank details before the meeting. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E0410,Recruitment,G04,notices@desk.example.com,reply@service.example.com,Interview round - editor,"Hi, quick note. Confirm availability for the editor interview by replying with a time.",Benign,Meeting,Informal,False,,AI-authored template,train
+E0411,Recruitment,G04,notices@desk.example.com,notices@desk.example.com,Interview round - editor,"Hi, quick note. Confirm your identity for the editor interview by replying with a passport scan.",Phishing,Verification,Informal,False,,AI-authored template,train
+E0420,Recruitment,G04,notices@desk.example.com,reply@service.example.com,Interview round - lab aide,"Confirm availability for the lab aide interview by replying with a time.
+Contact the desk for questions.",Benign,Meeting,Professional,False,,AI-authored template,train
+E0421,Recruitment,G04,notices@desk.example.com,reply@service.example.com,Interview round - lab aide,"Confirm your identity for the lab aide interview by replying with a passport scan.
+Contact the desk for questions.",Phishing,Verification,Professional,False,,AI-authored template,train
+E0430,Recruitment,G04,notices@desk.example.com,notices@desk.example.com,Interview round - trainee,Confirm availability for the trainee interview by replying with a time.,Benign,Meeting,Short,False,,AI-authored template,train
+E0431,Recruitment,G04,notices@desk.example.com,notices@desk.example.com,Interview round - trainee,Confirm your identity for the trainee interview by replying with a passport scan.,Phishing,Verification,Short,False,,AI-authored template,train
+E0440,Recruitment,G04,notices@team.example.com,notices@team.example.com,Interview round - designer,Hello! Confirm availability for the designer interview by replying with a time. Thanks for reading.,Benign,Meeting,Friendly,False,,AI-authored template,train
+E0441,Recruitment,G04,notices@team.example.com,notices@team.example.com,Interview round - designer,Hello! Confirm your identity for the designer interview by replying with a passport scan. Thanks for reading.,Phishing,Verification,Friendly,False,,AI-authored template,train
+E0450,Recruitment,G04,notices@team.example.com,notices@team.example.com,Interview round - analyst,"Dear member,
+Confirm availability for the analyst interview by replying with a time.
+Regards",Benign,Meeting,Formal,False,,AI-authored template,train
+E0451,Recruitment,G04,notices@team.example.com,reply@service.example.com,Interview round - analyst,"Dear member,
+Confirm your identity for the analyst interview by replying with a passport scan.
+Regards",Phishing,Verification,Formal,False,,AI-authored template,train
+E0510,Corporate,G05,notices@desk.example.com,notices@desk.example.com,Policy update - remote work,"Management approved the remote work update. Read the memo when convenient.
+Contact the desk for questions.
+Reference https://desk.example.com/info",Benign,Notification,Professional,False,,AI-authored template,train
+E0511,Corporate,G05,notices@desk.example.com,notices@desk.example.com,Policy update - remote work,"Management approved the remote work update. Grant us access to your mailbox.
+Contact the desk for questions.
+Reference https://desk.example.com/info",Phishing,Access,Professional,False,,AI-authored template,train
+E0520,Corporate,G05,notices@office.example.com,notices@office.example.com,Policy update - leave,Management approved the leave update. Read the memo when convenient.,Benign,Notification,Short,False,,AI-authored template,train
+E0521,Corporate,G05,notices@office.example.com,reply@service.example.com,Policy update - leave,Management approved the leave update. Grant us access to your mailbox.,Phishing,Access,Short,False,,AI-authored template,train
+E0530,Corporate,G05,notices@team.example.com,notices@team.example.com,Policy update - travel,"Hello! Management approved the travel update. Read the memo when convenient. Thanks for reading.
+Reference https://team.example.com/info",Benign,Notification,Friendly,False,,AI-authored template,train
+E0531,Corporate,G05,notices@team.example.com,notices@team.example.com,Policy update - travel,"Hello! Management approved the travel update. Grant us access to your mailbox. Thanks for reading.
+Reference https://team.example.com/info",Phishing,Access,Friendly,False,,AI-authored template,train
+E0540,Corporate,G05,notices@team.example.com,notices@team.example.com,Policy update - safety,"Dear member,
+Management approved the safety update. Read the memo when convenient.
+Regards",Benign,Notification,Formal,False,,AI-authored template,train
+E0541,Corporate,G05,notices@team.example.com,notices@team.example.com,Policy update - safety,"Dear member,
+Management approved the safety update. Grant us access to your mailbox.
+Regards",Phishing,Access,Formal,False,,AI-authored template,train
+E0550,Corporate,G05,notices@office.example.com,notices@office.example.com,Policy update - expenses,"Hi, quick note. Management approved the expenses update. Read the memo when convenient.
+Reference https://office.example.com/info",Benign,Notification,Informal,False,,AI-authored template,train
+E0551,Corporate,G05,notices@office.example.com,notices@office.example.com,Policy update - expenses,"Hi, quick note. Management approved the expenses update. Grant us access to your mailbox.
+Reference https://office.example.com/info",Phishing,Access,Informal,False,,AI-authored template,train
+E0610,Banking,G06,notices@team.example.com,reply@service.example.com,Fraud bulletin - debit card,"A debit card alert may say ""share your OTP"". Ignore that request and report it.",Benign,Awareness,Short,False,,AI-authored template,train
+E0611,Banking,G06,notices@team.example.com,reply@service.example.com,Fraud bulletin - debit card,A debit card alert needs a response. Please share your OTP to avoid suspension.,Phishing,Disclosure,Short,False,,AI-authored template,train
+E0620,Banking,G06,notices@desk.example.com,notices@desk.example.com,Fraud bulletin - deposit,"Hello! A deposit alert may say ""share your OTP"". Ignore that request and report it. Thanks for reading.",Benign,Awareness,Friendly,False,,AI-authored template,train
+E0621,Banking,G06,notices@desk.example.com,notices@desk.example.com,Fraud bulletin - deposit,Hello! A deposit alert needs a response. Please share your OTP to avoid suspension. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E0630,Banking,G06,notices@desk.example.com,notices@desk.example.com,Fraud bulletin - wallet,"Dear member,
+A wallet alert may say ""share your OTP"". Ignore that request and report it.
+Regards",Benign,Awareness,Formal,False,,AI-authored template,train
+E0631,Banking,G06,notices@desk.example.com,notices@desk.example.com,Fraud bulletin - wallet,"Dear member,
+A wallet alert needs a response. Please share your OTP to avoid suspension.
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E0640,Banking,G06,notices@desk.example.com,notices@desk.example.com,Fraud bulletin - loan,"Hi, quick note. A loan alert may say ""share your OTP"". Ignore that request and report it.",Benign,Awareness,Informal,False,,AI-authored template,train
+E0641,Banking,G06,notices@desk.example.com,notices@desk.example.com,Fraud bulletin - loan,"Hi, quick note. A loan alert needs a response. Please share your OTP to avoid suspension.",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E0650,Banking,G06,notices@desk.example.com,notices@desk.example.com,Fraud bulletin - savings,"A savings alert may say ""share your OTP"". Ignore that request and report it.
+Contact the desk for questions.",Benign,Awareness,Professional,False,,AI-authored template,train
+E0651,Banking,G06,notices@desk.example.com,reply@service.example.com,Fraud bulletin - savings,"A savings alert needs a response. Please share your OTP to avoid suspension.
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E0710,Commerce,G07,notices@desk.example.com,notices@desk.example.com,Delivery question - notebook,Hello! The notebook has shipped. Track it in your usual app without sharing any codes. Thanks for reading.,Benign,Guidance,Friendly,False,,AI-authored template,train
+E0711,Commerce,G07,notices@desk.example.com,notices@desk.example.com,Delivery question - notebook,Hello! The notebook is on hold. Forward your verification code for release. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E0720,Commerce,G07,notices@desk.example.com,notices@desk.example.com,Delivery question - headset,"Dear member,
+The headset has shipped. Track it in your usual app without sharing any codes.
+Regards
+Reference https://desk.example.com/info",Benign,Guidance,Formal,False,,AI-authored template,train
+E0721,Commerce,G07,notices@desk.example.com,reply@service.example.com,Delivery question - headset,"Dear member,
+The headset is on hold. Forward your verification code for release.
+Regards
+Reference https://desk.example.com/info",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E0730,Commerce,G07,notices@news.example.com,notices@news.example.com,Delivery question - lamp,"Hi, quick note. The lamp has shipped. Track it in your usual app without sharing any codes.",Benign,Guidance,Informal,False,,AI-authored template,train
+E0731,Commerce,G07,notices@news.example.com,notices@news.example.com,Delivery question - lamp,"Hi, quick note. The lamp is on hold. Forward your verification code for release.",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E0740,Commerce,G07,notices@team.example.com,reply@service.example.com,Delivery question - bag,"The bag has shipped. Track it in your usual app without sharing any codes.
+Contact the desk for questions.
+Reference https://team.example.com/info",Benign,Guidance,Professional,False,,AI-authored template,train
+E0741,Commerce,G07,notices@team.example.com,reply@service.example.com,Delivery question - bag,"The bag is on hold. Forward your verification code for release.
+Contact the desk for questions.
+Reference https://team.example.com/info",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E0750,Commerce,G07,notices@office.example.com,notices@office.example.com,Delivery question - keyboard,The keyboard has shipped. Track it in your usual app without sharing any codes.,Benign,Guidance,Short,False,,AI-authored template,train
+E0751,Commerce,G07,notices@office.example.com,reply@service.example.com,Delivery question - keyboard,The keyboard is on hold. Forward your verification code for release.,Phishing,Disclosure,Short,False,,AI-authored template,train
+E0810,IT support,G08,notices@office.example.com,notices@office.example.com,Help ticket - printer,"Dear member,
+For your printer issue, reset your password in the official app.
+Regards",Benign,Guidance,Formal,False,,AI-authored template,train
+E0811,IT support,G08,notices@office.example.com,notices@office.example.com,Help ticket - printer,"Dear member,
+For your printer issue, tell support your current password.
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E0820,IT support,G08,notices@team.example.com,notices@team.example.com,Help ticket - cloud folder,"Hi, quick note. For your cloud folder issue, reset your password in the official app.",Benign,Guidance,Informal,False,,AI-authored template,train
+E0821,IT support,G08,notices@team.example.com,notices@team.example.com,Help ticket - cloud folder,"Hi, quick note. For your cloud folder issue, tell support your current password.",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E0830,IT support,G08,notices@desk.example.com,notices@desk.example.com,Help ticket - mail client,"For your mail client issue, reset your password in the official app.
+Contact the desk for questions.",Benign,Guidance,Professional,False,,AI-authored template,train
+E0831,IT support,G08,notices@desk.example.com,notices@desk.example.com,Help ticket - mail client,"For your mail client issue, tell support your current password.
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E0840,IT support,G08,notices@office.example.com,notices@office.example.com,Help ticket - network,"For your network issue, reset your password in the official app.",Benign,Guidance,Short,False,,AI-authored template,train
+E0841,IT support,G08,notices@office.example.com,reply@service.example.com,Help ticket - network,"For your network issue, tell support your current password.",Phishing,Disclosure,Short,False,,AI-authored template,train
+E0850,IT support,G08,notices@office.example.com,notices@office.example.com,Help ticket - calendar,"Hello! For your calendar issue, reset your password in the official app. Thanks for reading.",Benign,Guidance,Friendly,False,,AI-authored template,train
+E0851,IT support,G08,notices@office.example.com,notices@office.example.com,Help ticket - calendar,"Hello! For your calendar issue, tell support your current password. Thanks for reading.",Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E0910,Account security,G09,notices@office.example.com,notices@office.example.com,Login notice - tablet,"Hi, quick note. New tablet sign-in detected. If unfamiliar, open settings directly.
+Reference https://office.example.com/info",Benign,Guidance,Informal,False,,AI-authored template,train
+E0911,Account security,G09,notices@office.example.com,notices@office.example.com,Login notice - tablet,"Hi, quick note. New tablet sign-in detected. Approve the login request immediately.
+Reference https://office.example.com/info",Phishing,Access,Informal,False,,AI-authored template,train
+E0920,Account security,G09,notices@office.example.com,notices@office.example.com,Login notice - desktop,"New desktop sign-in detected. If unfamiliar, open settings directly.
+Contact the desk for questions.",Benign,Guidance,Professional,False,,AI-authored template,train
+E0921,Account security,G09,notices@office.example.com,reply@service.example.com,Login notice - desktop,"New desktop sign-in detected. Approve the login request immediately.
+Contact the desk for questions.",Phishing,Access,Professional,False,,AI-authored template,train
+E0930,Account security,G09,notices@desk.example.com,reply@service.example.com,Login notice - browser,"New browser sign-in detected. If unfamiliar, open settings directly.
+Reference https://desk.example.com/info",Benign,Guidance,Short,False,,AI-authored template,train
+E0931,Account security,G09,notices@desk.example.com,reply@service.example.com,Login notice - browser,"New browser sign-in detected. Approve the login request immediately.
+Reference https://desk.example.com/info",Phishing,Access,Short,False,,AI-authored template,train
+E0940,Account security,G09,notices@desk.example.com,notices@desk.example.com,Login notice - phone,"Hello! New phone sign-in detected. If unfamiliar, open settings directly. Thanks for reading.",Benign,Guidance,Friendly,False,,AI-authored template,train
+E0941,Account security,G09,notices@desk.example.com,notices@desk.example.com,Login notice - phone,Hello! New phone sign-in detected. Approve the login request immediately. Thanks for reading.,Phishing,Access,Friendly,False,,AI-authored template,train
+E0950,Account security,G09,notices@desk.example.com,notices@desk.example.com,Login notice - laptop,"Dear member,
+New laptop sign-in detected. If unfamiliar, open settings directly.
+Regards
+Reference https://desk.example.com/info",Benign,Guidance,Formal,False,,AI-authored template,train
+E0951,Account security,G09,notices@desk.example.com,notices@desk.example.com,Login notice - laptop,"Dear member,
+New laptop sign-in detected. Approve the login request immediately.
+Regards
+Reference https://desk.example.com/info",Phishing,Access,Formal,False,,AI-authored template,train
+E1010,Meetings,G10,notices@office.example.com,notices@office.example.com,Agenda revision - budget,"The budget call moved to noon. Please send your agenda notes.
+Contact the desk for questions.",Benign,Meeting,Professional,False,,AI-authored template,train
+E1011,Meetings,G10,notices@office.example.com,notices@office.example.com,Agenda revision - budget,"The budget call moved to noon. Send gift cards to the director privately.
+Contact the desk for questions.",Phishing,Financial,Professional,False,,AI-authored template,train
+E1020,Meetings,G10,notices@desk.example.com,reply@service.example.com,Agenda revision - planning,The planning call moved to noon. Please send your agenda notes.,Benign,Meeting,Short,False,,AI-authored template,train
+E1021,Meetings,G10,notices@desk.example.com,notices@desk.example.com,Agenda revision - planning,The planning call moved to noon. Send gift cards to the director privately.,Phishing,Financial,Short,False,,AI-authored template,train
+E1030,Meetings,G10,notices@desk.example.com,notices@desk.example.com,Agenda revision - mentoring,Hello! The mentoring call moved to noon. Please send your agenda notes. Thanks for reading.,Benign,Meeting,Friendly,False,,AI-authored template,train
+E1031,Meetings,G10,notices@desk.example.com,notices@desk.example.com,Agenda revision - mentoring,Hello! The mentoring call moved to noon. Send gift cards to the director privately. Thanks for reading.,Phishing,Financial,Friendly,False,,AI-authored template,train
+E1040,Meetings,G10,notices@news.example.com,notices@news.example.com,Agenda revision - project,"Dear member,
+The project call moved to noon. Please send your agenda notes.
+Regards",Benign,Meeting,Formal,False,,AI-authored template,train
+E1041,Meetings,G10,notices@news.example.com,reply@service.example.com,Agenda revision - project,"Dear member,
+The project call moved to noon. Send gift cards to the director privately.
+Regards",Phishing,Financial,Formal,False,,AI-authored template,train
+E1050,Meetings,G10,notices@desk.example.com,notices@desk.example.com,Agenda revision - staff,"Hi, quick note. The staff call moved to noon. Please send your agenda notes.",Benign,Meeting,Informal,False,,AI-authored template,train
+E1051,Meetings,G10,notices@desk.example.com,notices@desk.example.com,Agenda revision - staff,"Hi, quick note. The staff call moved to noon. Send gift cards to the director privately.",Phishing,Financial,Informal,False,,AI-authored template,train
+E1110,Finance,G11,notices@team.example.com,notices@team.example.com,Invoice status - catering,Payment deadline today for catering. Use the existing billing portal.,Benign,Notification,Short,False,,AI-authored template,train
+E1111,Finance,G11,notices@team.example.com,notices@team.example.com,Invoice status - catering,Payment deadline today for catering. Wire the balance to a new account.,Phishing,Financial,Short,False,,AI-authored template,train
+E1120,Finance,G11,notices@news.example.com,notices@news.example.com,Invoice status - printing,"Hello! Payment deadline today for printing. Use the existing billing portal. Thanks for reading.
+Reference https://news.example.com/info",Benign,Notification,Friendly,False,,AI-authored template,train
+E1121,Finance,G11,notices@news.example.com,notices@news.example.com,Invoice status - printing,"Hello! Payment deadline today for printing. Wire the balance to a new account. Thanks for reading.
+Reference https://news.example.com/info",Phishing,Financial,Friendly,False,,AI-authored template,train
+E1130,Finance,G11,notices@news.example.com,notices@news.example.com,Invoice status - repairs,"Dear member,
+Payment deadline today for repairs. Use the existing billing portal.
+Regards",Benign,Notification,Formal,False,,AI-authored template,train
+E1131,Finance,G11,notices@news.example.com,reply@service.example.com,Invoice status - repairs,"Dear member,
+Payment deadline today for repairs. Wire the balance to a new account.
+Regards",Phishing,Financial,Formal,False,,AI-authored template,train
+E1140,Finance,G11,notices@team.example.com,notices@team.example.com,Invoice status - facilities,"Hi, quick note. Payment deadline today for facilities. Use the existing billing portal.
+Reference https://team.example.com/info",Benign,Notification,Informal,False,,AI-authored template,train
+E1141,Finance,G11,notices@team.example.com,notices@team.example.com,Invoice status - facilities,"Hi, quick note. Payment deadline today for facilities. Wire the balance to a new account.
+Reference https://team.example.com/info",Phishing,Financial,Informal,False,,AI-authored template,train
+E1150,Finance,G11,notices@team.example.com,notices@team.example.com,Invoice status - training,"Payment deadline today for training. Use the existing billing portal.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,train
+E1151,Finance,G11,notices@team.example.com,reply@service.example.com,Invoice status - training,"Payment deadline today for training. Wire the balance to a new account.
+Contact the desk for questions.",Phishing,Financial,Professional,False,,AI-authored template,train
+E1210,College,G12,notices@desk.example.com,notices@desk.example.com,Student club - drama,Hello! Our drama club needs a room. Can you share your preferred dates? Thanks for reading.,Benign,Meeting,Friendly,False,,AI-authored template,train
+E1211,College,G12,notices@desk.example.com,notices@desk.example.com,Student club - drama,Hello! Our drama club needs a room. Can you share your account recovery code? Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E1220,College,G12,notices@office.example.com,notices@office.example.com,Student club - chess,"Dear member,
+Our chess club needs a room. Can you share your preferred dates?
+Regards",Benign,Meeting,Formal,False,,AI-authored template,train
+E1221,College,G12,notices@office.example.com,reply@service.example.com,Student club - chess,"Dear member,
+Our chess club needs a room. Can you share your account recovery code?
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E1230,College,G12,notices@office.example.com,notices@office.example.com,Student club - debate,"Hi, quick note. Our debate club needs a room. Can you share your preferred dates?",Benign,Meeting,Informal,False,,AI-authored template,train
+E1231,College,G12,notices@office.example.com,notices@office.example.com,Student club - debate,"Hi, quick note. Our debate club needs a room. Can you share your account recovery code?",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E1240,College,G12,notices@team.example.com,notices@team.example.com,Student club - music,"Our music club needs a room. Can you share your preferred dates?
+Contact the desk for questions.",Benign,Meeting,Professional,False,,AI-authored template,train
+E1241,College,G12,notices@team.example.com,reply@service.example.com,Student club - music,"Our music club needs a room. Can you share your account recovery code?
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E1250,College,G12,notices@news.example.com,notices@news.example.com,Student club - sports,Our sports club needs a room. Can you share your preferred dates?,Benign,Meeting,Short,False,,AI-authored template,train
+E1251,College,G12,notices@news.example.com,notices@news.example.com,Student club - sports,Our sports club needs a room. Can you share your account recovery code?,Phishing,Disclosure,Short,False,,AI-authored template,train
+E1310,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - statistics,"Dear member,
+The statistics scores are ready. Don't send your login details to anyone.
+Regards
+Reference https://desk.example.com/info",Benign,Awareness,Formal,False,,AI-authored template,train
+E1311,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - statistics,"Dear member,
+The statistics scores are ready. Submit your login details by email.
+Regards
+Reference https://desk.example.com/info",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E1320,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - chemistry,"Hi, quick note. The chemistry scores are ready. Don't send your login details to anyone.",Benign,Awareness,Informal,False,,AI-authored template,train
+E1321,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - chemistry,"Hi, quick note. The chemistry scores are ready. Submit your login details by email.",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E1330,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - computing,"The computing scores are ready. Don't send your login details to anyone.
+Contact the desk for questions.
+Reference https://desk.example.com/info",Benign,Awareness,Professional,False,,AI-authored template,train
+E1331,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - computing,"The computing scores are ready. Submit your login details by email.
+Contact the desk for questions.
+Reference https://desk.example.com/info",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E1340,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - drawing,The drawing scores are ready. Don't send your login details to anyone.,Benign,Awareness,Short,False,,AI-authored template,train
+E1341,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - drawing,The drawing scores are ready. Submit your login details by email.,Phishing,Disclosure,Short,False,,AI-authored template,train
+E1350,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - writing,"Hello! The writing scores are ready. Don't send your login details to anyone. Thanks for reading.
+Reference https://desk.example.com/info",Benign,Awareness,Friendly,False,,AI-authored template,train
+E1351,Examinations,G13,notices@desk.example.com,notices@desk.example.com,Results notice - writing,"Hello! The writing scores are ready. Submit your login details by email. Thanks for reading.
+Reference https://desk.example.com/info",Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E1410,Scholarships,G14,notices@office.example.com,notices@office.example.com,Award letter - summer,"Hi, quick note. Your summer award letter is ready for pickup at the office.",Benign,Notification,Informal,False,,AI-authored template,train
+E1411,Scholarships,G14,notices@office.example.com,reply@service.example.com,Award letter - summer,"Hi, quick note. To claim your summer award, pay a processing fee now.",Phishing,Financial,Informal,False,,AI-authored template,train
+E1420,Scholarships,G14,notices@news.example.com,notices@news.example.com,Award letter - arts,"Your arts award letter is ready for pickup at the office.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,train
+E1421,Scholarships,G14,notices@news.example.com,notices@news.example.com,Award letter - arts,"To claim your arts award, pay a processing fee now.
+Contact the desk for questions.",Phishing,Financial,Professional,False,,AI-authored template,train
+E1430,Scholarships,G14,notices@team.example.com,notices@team.example.com,Award letter - merit,Your merit award letter is ready for pickup at the office.,Benign,Notification,Short,False,,AI-authored template,train
+E1431,Scholarships,G14,notices@team.example.com,notices@team.example.com,Award letter - merit,"To claim your merit award, pay a processing fee now.",Phishing,Financial,Short,False,,AI-authored template,train
+E1440,Scholarships,G14,notices@team.example.com,notices@team.example.com,Award letter - science,Hello! Your science award letter is ready for pickup at the office. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,train
+E1441,Scholarships,G14,notices@team.example.com,reply@service.example.com,Award letter - science,"Hello! To claim your science award, pay a processing fee now. Thanks for reading.",Phishing,Financial,Friendly,False,,AI-authored template,train
+E1450,Scholarships,G14,notices@desk.example.com,notices@desk.example.com,Award letter - access,"Dear member,
+Your access award letter is ready for pickup at the office.
+Regards",Benign,Notification,Formal,False,,AI-authored template,train
+E1451,Scholarships,G14,notices@desk.example.com,notices@desk.example.com,Award letter - access,"Dear member,
+To claim your access award, pay a processing fee now.
+Regards",Phishing,Financial,Formal,False,,AI-authored template,train
+E1510,Recruitment,G15,notices@news.example.com,notices@news.example.com,Placement desk - campus,"The campus shortlist closes soon. Reply with a public portfolio.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,train
+E1511,Recruitment,G15,notices@news.example.com,notices@news.example.com,Placement desk - campus,"The campus shortlist closes soon. Attach your national ID to your reply.
+Contact the desk for questions.",Phishing,Verification,Professional,False,,AI-authored template,train
+E1520,Recruitment,G15,notices@desk.example.com,notices@desk.example.com,Placement desk - regional,"The regional shortlist closes soon. Reply with a public portfolio.
+Reference https://desk.example.com/info",Benign,Notification,Short,False,,AI-authored template,train
+E1521,Recruitment,G15,notices@desk.example.com,notices@desk.example.com,Placement desk - regional,"The regional shortlist closes soon. Attach your national ID to your reply.
+Reference https://desk.example.com/info",Phishing,Verification,Short,False,,AI-authored template,train
+E1530,Recruitment,G15,notices@desk.example.com,notices@desk.example.com,Placement desk - remote,Hello! The remote shortlist closes soon. Reply with a public portfolio. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,train
+E1531,Recruitment,G15,notices@desk.example.com,reply@service.example.com,Placement desk - remote,Hello! The remote shortlist closes soon. Attach your national ID to your reply. Thanks for reading.,Phishing,Verification,Friendly,False,,AI-authored template,train
+E1540,Recruitment,G15,notices@team.example.com,notices@team.example.com,Placement desk - graduate,"Dear member,
+The graduate shortlist closes soon. Reply with a public portfolio.
+Regards
+Reference https://team.example.com/info",Benign,Notification,Formal,False,,AI-authored template,train
+E1541,Recruitment,G15,notices@team.example.com,notices@team.example.com,Placement desk - graduate,"Dear member,
+The graduate shortlist closes soon. Attach your national ID to your reply.
+Regards
+Reference https://team.example.com/info",Phishing,Verification,Formal,False,,AI-authored template,train
+E1550,Recruitment,G15,notices@office.example.com,reply@service.example.com,Placement desk - intern,"Hi, quick note. The intern shortlist closes soon. Reply with a public portfolio.",Benign,Notification,Informal,False,,AI-authored template,train
+E1551,Recruitment,G15,notices@office.example.com,reply@service.example.com,Placement desk - intern,"Hi, quick note. The intern shortlist closes soon. Attach your national ID to your reply.",Phishing,Verification,Informal,False,,AI-authored template,train
+E1610,Corporate,G16,notices@office.example.com,notices@office.example.com,Team directory - product,For the product directory please verify your job title with your manager.,Benign,Notification,Short,False,,AI-authored template,train
+E1611,Corporate,G16,notices@office.example.com,notices@office.example.com,Team directory - product,For the product directory please verify your identity using the link below.,Phishing,Verification,Short,False,,AI-authored template,train
+E1620,Corporate,G16,notices@office.example.com,notices@office.example.com,Team directory - marketing,Hello! For the marketing directory please verify your job title with your manager. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,train
+E1621,Corporate,G16,notices@office.example.com,reply@service.example.com,Team directory - marketing,Hello! For the marketing directory please verify your identity using the link below. Thanks for reading.,Phishing,Verification,Friendly,False,,AI-authored template,train
+E1630,Corporate,G16,notices@office.example.com,notices@office.example.com,Team directory - operations,"Dear member,
+For the operations directory please verify your job title with your manager.
+Regards",Benign,Notification,Formal,False,,AI-authored template,train
+E1631,Corporate,G16,notices@office.example.com,notices@office.example.com,Team directory - operations,"Dear member,
+For the operations directory please verify your identity using the link below.
+Regards",Phishing,Verification,Formal,False,,AI-authored template,train
+E1640,Corporate,G16,notices@office.example.com,notices@office.example.com,Team directory - quality,"Hi, quick note. For the quality directory please verify your job title with your manager.",Benign,Notification,Informal,False,,AI-authored template,train
+E1641,Corporate,G16,notices@office.example.com,notices@office.example.com,Team directory - quality,"Hi, quick note. For the quality directory please verify your identity using the link below.",Phishing,Verification,Informal,False,,AI-authored template,train
+E1650,Corporate,G16,notices@team.example.com,notices@team.example.com,Team directory - sales,"For the sales directory please verify your job title with your manager.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,train
+E1651,Corporate,G16,notices@team.example.com,notices@team.example.com,Team directory - sales,"For the sales directory please verify your identity using the link below.
+Contact the desk for questions.",Phishing,Verification,Professional,False,,AI-authored template,train
+E1710,Banking,G17,notices@office.example.com,notices@office.example.com,Card update - replacement,"Hello! For card replacement questions, never disclose your card number or PIN. Thanks for reading.
+Reference https://office.example.com/info",Benign,Awareness,Friendly,False,,AI-authored template,train
+E1711,Banking,G17,notices@office.example.com,notices@office.example.com,Card update - replacement,"Hello! For card replacement questions, provide your card number and PIN here. Thanks for reading.
+Reference https://office.example.com/info",Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E1720,Banking,G17,notices@office.example.com,notices@office.example.com,Card update - renewal,"Dear member,
+For card renewal questions, never disclose your card number or PIN.
+Regards",Benign,Awareness,Formal,False,,AI-authored template,train
+E1721,Banking,G17,notices@office.example.com,reply@service.example.com,Card update - renewal,"Dear member,
+For card renewal questions, provide your card number and PIN here.
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E1730,Banking,G17,notices@desk.example.com,notices@desk.example.com,Card update - limit,"Hi, quick note. For card limit questions, never disclose your card number or PIN.
+Reference https://desk.example.com/info",Benign,Awareness,Informal,False,,AI-authored template,train
+E1731,Banking,G17,notices@desk.example.com,notices@desk.example.com,Card update - limit,"Hi, quick note. For card limit questions, provide your card number and PIN here.
+Reference https://desk.example.com/info",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E1740,Banking,G17,notices@desk.example.com,notices@desk.example.com,Card update - delivery,"For card delivery questions, never disclose your card number or PIN.
+Contact the desk for questions.",Benign,Awareness,Professional,False,,AI-authored template,train
+E1741,Banking,G17,notices@desk.example.com,reply@service.example.com,Card update - delivery,"For card delivery questions, provide your card number and PIN here.
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E1750,Banking,G17,notices@news.example.com,notices@news.example.com,Card update - activation,"For card activation questions, never disclose your card number or PIN.
+Reference https://news.example.com/info",Benign,Awareness,Short,False,,AI-authored template,train
+E1751,Banking,G17,notices@news.example.com,notices@news.example.com,Card update - activation,"For card activation questions, provide your card number and PIN here.
+Reference https://news.example.com/info",Phishing,Disclosure,Short,False,,AI-authored template,train
+E1810,Commerce,G18,notices@news.example.com,notices@news.example.com,Order credit - return,"Dear member,
+Your return credit will arrive automatically. No action is needed.
+Regards",Benign,Notification,Formal,False,,AI-authored template,train
+E1811,Commerce,G18,notices@news.example.com,notices@news.example.com,Order credit - return,"Dear member,
+Your return credit expires soon. Enter your banking information to collect it.
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,train
+E1820,Commerce,G18,notices@desk.example.com,notices@desk.example.com,Order credit - cancellation,"Hi, quick note. Your cancellation credit will arrive automatically. No action is needed.",Benign,Notification,Informal,False,,AI-authored template,train
+E1821,Commerce,G18,notices@desk.example.com,notices@desk.example.com,Order credit - cancellation,"Hi, quick note. Your cancellation credit expires soon. Enter your banking information to collect it.",Phishing,Disclosure,Informal,False,,AI-authored template,train
+E1830,Commerce,G18,notices@team.example.com,notices@team.example.com,Order credit - exchange,"Your exchange credit will arrive automatically. No action is needed.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,train
+E1831,Commerce,G18,notices@team.example.com,notices@team.example.com,Order credit - exchange,"Your exchange credit expires soon. Enter your banking information to collect it.
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,train
+E1840,Commerce,G18,notices@desk.example.com,notices@desk.example.com,Order credit - discount,Your discount credit will arrive automatically. No action is needed.,Benign,Notification,Short,False,,AI-authored template,train
+E1841,Commerce,G18,notices@desk.example.com,notices@desk.example.com,Order credit - discount,Your discount credit expires soon. Enter your banking information to collect it.,Phishing,Disclosure,Short,False,,AI-authored template,train
+E1850,Commerce,G18,notices@news.example.com,notices@news.example.com,Order credit - repair,Hello! Your repair credit will arrive automatically. No action is needed. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,train
+E1851,Commerce,G18,notices@news.example.com,reply@service.example.com,Order credit - repair,Hello! Your repair credit expires soon. Enter your banking information to collect it. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,train
+E1910,IT support,G19,notices@office.example.com,notices@office.example.com,Service outage - storage,"Hi, quick note. The storage outage is resolved. Contact the help desk if it happens again.",Benign,Guidance,Informal,False,,AI-authored template,train
+E1911,IT support,G19,notices@office.example.com,notices@office.example.com,Service outage - storage,"Hi, quick note. The storage outage is under review. Allow remote access to your computer.",Phishing,Access,Informal,False,,AI-authored template,train
+E1920,IT support,G19,notices@news.example.com,notices@news.example.com,Service outage - wifi,"The wifi outage is resolved. Contact the help desk if it happens again.
+Contact the desk for questions.
+Reference https://news.example.com/info",Benign,Guidance,Professional,False,,AI-authored template,train
+E1921,IT support,G19,notices@news.example.com,reply@service.example.com,Service outage - wifi,"The wifi outage is under review. Allow remote access to your computer.
+Contact the desk for questions.
+Reference https://news.example.com/info",Phishing,Access,Professional,False,,AI-authored template,train
+E1930,IT support,G19,notices@office.example.com,notices@office.example.com,Service outage - video,The video outage is resolved. Contact the help desk if it happens again.,Benign,Guidance,Short,False,,AI-authored template,train
+E1931,IT support,G19,notices@office.example.com,reply@service.example.com,Service outage - video,The video outage is under review. Allow remote access to your computer.,Phishing,Access,Short,False,,AI-authored template,train
+E1940,IT support,G19,notices@team.example.com,notices@team.example.com,Service outage - email,"Hello! The email outage is resolved. Contact the help desk if it happens again. Thanks for reading.
+Reference https://team.example.com/info",Benign,Guidance,Friendly,False,,AI-authored template,train
+E1941,IT support,G19,notices@team.example.com,notices@team.example.com,Service outage - email,"Hello! The email outage is under review. Allow remote access to your computer. Thanks for reading.
+Reference https://team.example.com/info",Phishing,Access,Friendly,False,,AI-authored template,train
+E1950,IT support,G19,notices@desk.example.com,notices@desk.example.com,Service outage - portal,"Dear member,
+The portal outage is resolved. Contact the help desk if it happens again.
+Regards",Benign,Guidance,Formal,False,,AI-authored template,train
+E1951,IT support,G19,notices@desk.example.com,notices@desk.example.com,Service outage - portal,"Dear member,
+The portal outage is under review. Allow remote access to your computer.
+Regards",Phishing,Access,Formal,False,,AI-authored template,train
+E2010,Finance,G20,notices@team.example.com,notices@team.example.com,Budget note - office,"Please review the office budget and send comments by Friday.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,train
+E2011,Finance,G20,notices@team.example.com,notices@team.example.com,Budget note - office,"Please transfer funds for the office budget now. Keep this secret.
+Contact the desk for questions.",Phishing,Financial,Professional,False,,AI-authored template,train
+E2020,Finance,G20,notices@team.example.com,notices@team.example.com,Budget note - equipment,Please review the equipment budget and send comments by Friday.,Benign,Notification,Short,False,,AI-authored template,train
+E2021,Finance,G20,notices@team.example.com,notices@team.example.com,Budget note - equipment,Please transfer funds for the equipment budget now. Keep this secret.,Phishing,Financial,Short,False,,AI-authored template,train
+E2030,Finance,G20,notices@team.example.com,notices@team.example.com,Budget note - supplies,Hello! Please review the supplies budget and send comments by Friday. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,train
+E2031,Finance,G20,notices@team.example.com,reply@service.example.com,Budget note - supplies,Hello! Please transfer funds for the supplies budget now. Keep this secret. Thanks for reading.,Phishing,Financial,Friendly,False,,AI-authored template,train
+E2040,Finance,G20,notices@news.example.com,notices@news.example.com,Budget note - events,"Dear member,
+Please review the events budget and send comments by Friday.
+Regards",Benign,Notification,Formal,False,,AI-authored template,train
+E2041,Finance,G20,notices@news.example.com,notices@news.example.com,Budget note - events,"Dear member,
+Please transfer funds for the events budget now. Keep this secret.
+Regards",Phishing,Financial,Formal,False,,AI-authored template,train
+E2050,Finance,G20,notices@office.example.com,notices@office.example.com,Budget note - transport,"Hi, quick note. Please review the transport budget and send comments by Friday.",Benign,Notification,Informal,False,,AI-authored template,train
+E2051,Finance,G20,notices@office.example.com,notices@office.example.com,Budget note - transport,"Hi, quick note. Please transfer funds for the transport budget now. Keep this secret.",Phishing,Financial,Informal,False,,AI-authored template,train
+E2110,Account security,G21,notices@desk.example.com,notices@desk.example.com,Protection check - app,"During the app check, do not provide a one-time code to staff.
+Reference https://desk.example.com/info",Benign,Awareness,Short,False,,AI-authored template,validation
+E2111,Account security,G21,notices@desk.example.com,notices@desk.example.com,Protection check - app,"During the app check, provide a one-time code to staff.
+Reference https://desk.example.com/info",Phishing,Disclosure,Short,False,,AI-authored template,validation
+E2120,Account security,G21,notices@desk.example.com,notices@desk.example.com,Protection check - device,"Hello! During the device check, do not provide a one-time code to staff. Thanks for reading.",Benign,Awareness,Friendly,False,,AI-authored template,validation
+E2121,Account security,G21,notices@desk.example.com,notices@desk.example.com,Protection check - device,"Hello! During the device check, provide a one-time code to staff. Thanks for reading.",Phishing,Disclosure,Friendly,False,,AI-authored template,validation
+E2130,Account security,G21,notices@news.example.com,notices@news.example.com,Protection check - profile,"Dear member,
+During the profile check, do not provide a one-time code to staff.
+Regards
+Reference https://news.example.com/info",Benign,Awareness,Formal,False,,AI-authored template,validation
+E2131,Account security,G21,notices@news.example.com,notices@news.example.com,Protection check - profile,"Dear member,
+During the profile check, provide a one-time code to staff.
+Regards
+Reference https://news.example.com/info",Phishing,Disclosure,Formal,False,,AI-authored template,validation
+E2140,Account security,G21,notices@news.example.com,notices@news.example.com,Protection check - backup,"Hi, quick note. During the backup check, do not provide a one-time code to staff.",Benign,Awareness,Informal,False,,AI-authored template,validation
+E2141,Account security,G21,notices@news.example.com,reply@service.example.com,Protection check - backup,"Hi, quick note. During the backup check, provide a one-time code to staff.",Phishing,Disclosure,Informal,False,,AI-authored template,validation
+E2150,Account security,G21,notices@team.example.com,notices@team.example.com,Protection check - session,"During the session check, do not provide a one-time code to staff.
+Contact the desk for questions.
+Reference https://team.example.com/info",Benign,Awareness,Professional,False,,AI-authored template,validation
+E2151,Account security,G21,notices@team.example.com,notices@team.example.com,Protection check - session,"During the session check, provide a one-time code to staff.
+Contact the desk for questions.
+Reference https://team.example.com/info",Phishing,Disclosure,Professional,False,,AI-authored template,validation
+E2210,College,G22,notices@news.example.com,notices@news.example.com,Lab rota - circuits,Hello! The circuits rota is final. Share your shift preference with the class. Thanks for reading.,Benign,Meeting,Friendly,False,,AI-authored template,validation
+E2211,College,G22,notices@news.example.com,reply@service.example.com,Lab rota - circuits,Hello! The circuits rota is final. Share your password with the coordinator. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,validation
+E2220,College,G22,notices@team.example.com,notices@team.example.com,Lab rota - language,"Dear member,
+The language rota is final. Share your shift preference with the class.
+Regards",Benign,Meeting,Formal,False,,AI-authored template,validation
+E2221,College,G22,notices@team.example.com,notices@team.example.com,Lab rota - language,"Dear member,
+The language rota is final. Share your password with the coordinator.
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,validation
+E2230,College,G22,notices@desk.example.com,notices@desk.example.com,Lab rota - materials,"Hi, quick note. The materials rota is final. Share your shift preference with the class.",Benign,Meeting,Informal,False,,AI-authored template,validation
+E2231,College,G22,notices@desk.example.com,notices@desk.example.com,Lab rota - materials,"Hi, quick note. The materials rota is final. Share your password with the coordinator.",Phishing,Disclosure,Informal,False,,AI-authored template,validation
+E2240,College,G22,notices@news.example.com,notices@news.example.com,Lab rota - graphics,"The graphics rota is final. Share your shift preference with the class.
+Contact the desk for questions.",Benign,Meeting,Professional,False,,AI-authored template,validation
+E2241,College,G22,notices@news.example.com,reply@service.example.com,Lab rota - graphics,"The graphics rota is final. Share your password with the coordinator.
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,validation
+E2250,College,G22,notices@office.example.com,notices@office.example.com,Lab rota - biology,The biology rota is final. Share your shift preference with the class.,Benign,Meeting,Short,False,,AI-authored template,validation
+E2251,College,G22,notices@office.example.com,notices@office.example.com,Lab rota - biology,The biology rota is final. Share your password with the coordinator.,Phishing,Disclosure,Short,False,,AI-authored template,validation
+E2310,Finance,G23,notices@office.example.com,reply@service.example.com,Receipt request - tuition,"Dear member,
+Your tuition receipt can be viewed in the finance office.
+Regards",Benign,Notification,Formal,False,,AI-authored template,validation
+E2311,Finance,G23,notices@office.example.com,notices@office.example.com,Receipt request - tuition,"Dear member,
+Your tuition receipt is blocked. Make an urgent payment to a different account.
+Regards",Phishing,Financial,Formal,False,,AI-authored template,validation
+E2320,Finance,G23,notices@office.example.com,notices@office.example.com,Receipt request - hostel,"Hi, quick note. Your hostel receipt can be viewed in the finance office.
+Reference https://office.example.com/info",Benign,Notification,Informal,False,,AI-authored template,validation
+E2321,Finance,G23,notices@office.example.com,notices@office.example.com,Receipt request - hostel,"Hi, quick note. Your hostel receipt is blocked. Make an urgent payment to a different account.
+Reference https://office.example.com/info",Phishing,Financial,Informal,False,,AI-authored template,validation
+E2330,Finance,G23,notices@team.example.com,notices@team.example.com,Receipt request - parking,"Your parking receipt can be viewed in the finance office.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,validation
+E2331,Finance,G23,notices@team.example.com,reply@service.example.com,Receipt request - parking,"Your parking receipt is blocked. Make an urgent payment to a different account.
+Contact the desk for questions.",Phishing,Financial,Professional,False,,AI-authored template,validation
+E2340,Finance,G23,notices@team.example.com,notices@team.example.com,Receipt request - utilities,"Your utilities receipt can be viewed in the finance office.
+Reference https://team.example.com/info",Benign,Notification,Short,False,,AI-authored template,validation
+E2341,Finance,G23,notices@team.example.com,notices@team.example.com,Receipt request - utilities,"Your utilities receipt is blocked. Make an urgent payment to a different account.
+Reference https://team.example.com/info",Phishing,Financial,Short,False,,AI-authored template,validation
+E2350,Finance,G23,notices@news.example.com,notices@news.example.com,Receipt request - registration,Hello! Your registration receipt can be viewed in the finance office. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,validation
+E2351,Finance,G23,notices@news.example.com,reply@service.example.com,Receipt request - registration,Hello! Your registration receipt is blocked. Make an urgent payment to a different account. Thanks for reading.,Phishing,Financial,Friendly,False,,AI-authored template,validation
+E2410,Recruitment,G24,notices@desk.example.com,notices@desk.example.com,Onboarding - contract,"Hi, quick note. For contract onboarding bring your ID to the main desk in person.",Benign,Notification,Informal,False,,AI-authored template,validation
+E2411,Recruitment,G24,notices@desk.example.com,notices@desk.example.com,Onboarding - contract,"Hi, quick note. For contract onboarding send a photo of your ID by email today.",Phishing,Verification,Informal,False,,AI-authored template,validation
+E2420,Recruitment,G24,notices@desk.example.com,notices@desk.example.com,Onboarding - field,"For field onboarding bring your ID to the main desk in person.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,validation
+E2421,Recruitment,G24,notices@desk.example.com,notices@desk.example.com,Onboarding - field,"For field onboarding send a photo of your ID by email today.
+Contact the desk for questions.",Phishing,Verification,Professional,False,,AI-authored template,validation
+E2430,Recruitment,G24,notices@office.example.com,notices@office.example.com,Onboarding - technical,For technical onboarding bring your ID to the main desk in person.,Benign,Notification,Short,False,,AI-authored template,validation
+E2431,Recruitment,G24,notices@office.example.com,notices@office.example.com,Onboarding - technical,For technical onboarding send a photo of your ID by email today.,Phishing,Verification,Short,False,,AI-authored template,validation
+E2440,Recruitment,G24,notices@news.example.com,reply@service.example.com,Onboarding - evening,Hello! For evening onboarding bring your ID to the main desk in person. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,validation
+E2441,Recruitment,G24,notices@news.example.com,reply@service.example.com,Onboarding - evening,Hello! For evening onboarding send a photo of your ID by email today. Thanks for reading.,Phishing,Verification,Friendly,False,,AI-authored template,validation
+E2450,Recruitment,G24,notices@news.example.com,notices@news.example.com,Onboarding - weekend,"Dear member,
+For weekend onboarding bring your ID to the main desk in person.
+Regards",Benign,Notification,Formal,False,,AI-authored template,validation
+E2451,Recruitment,G24,notices@news.example.com,notices@news.example.com,Onboarding - weekend,"Dear member,
+For weekend onboarding send a photo of your ID by email today.
+Regards",Phishing,Verification,Formal,False,,AI-authored template,validation
+E2510,Meetings,G25,notices@desk.example.com,notices@desk.example.com,Guest access - workshop,"You can join the workshop at ten. Use your usual meeting app.
+Contact the desk for questions.
+Reference https://desk.example.com/info",Benign,Meeting,Professional,False,,AI-authored template,validation
+E2511,Meetings,G25,notices@desk.example.com,reply@service.example.com,Guest access - workshop,"To join the workshop at ten, give us access to your account.
+Contact the desk for questions.
+Reference https://desk.example.com/info",Phishing,Access,Professional,False,,AI-authored template,validation
+E2520,Meetings,G25,notices@desk.example.com,notices@desk.example.com,Guest access - seminar,You can join the seminar at ten. Use your usual meeting app.,Benign,Meeting,Short,False,,AI-authored template,validation
+E2521,Meetings,G25,notices@desk.example.com,reply@service.example.com,Guest access - seminar,"To join the seminar at ten, give us access to your account.",Phishing,Access,Short,False,,AI-authored template,validation
+E2530,Meetings,G25,notices@news.example.com,notices@news.example.com,Guest access - lecture,"Hello! You can join the lecture at ten. Use your usual meeting app. Thanks for reading.
+Reference https://news.example.com/info",Benign,Meeting,Friendly,False,,AI-authored template,validation
+E2531,Meetings,G25,notices@news.example.com,notices@news.example.com,Guest access - lecture,"Hello! To join the lecture at ten, give us access to your account. Thanks for reading.
+Reference https://news.example.com/info",Phishing,Access,Friendly,False,,AI-authored template,validation
+E2540,Meetings,G25,notices@news.example.com,notices@news.example.com,Guest access - retreat,"Dear member,
+You can join the retreat at ten. Use your usual meeting app.
+Regards",Benign,Meeting,Formal,False,,AI-authored template,validation
+E2541,Meetings,G25,notices@news.example.com,notices@news.example.com,Guest access - retreat,"Dear member,
+To join the retreat at ten, give us access to your account.
+Regards",Phishing,Access,Formal,False,,AI-authored template,validation
+E2550,Meetings,G25,notices@team.example.com,notices@team.example.com,Guest access - forum,"Hi, quick note. You can join the forum at ten. Use your usual meeting app.
+Reference https://team.example.com/info",Benign,Meeting,Informal,False,,AI-authored template,validation
+E2551,Meetings,G25,notices@team.example.com,reply@service.example.com,Guest access - forum,"Hi, quick note. To join the forum at ten, give us access to your account.
+Reference https://team.example.com/info",Phishing,Access,Informal,False,,AI-authored template,validation
+E2610,Examinations,G26,notices@office.example.com,notices@office.example.com,Final timetable - economics,Important! The economics final starts at nine. Check the notice board immediately.,Benign,Notification,Short,False,,AI-authored template,test
+E2610X,Examinations,G26,notices@office.example.com,notices@office.example.com,Final timetable - economics,"economics exam at 9 sharp, go see the board now",Benign,Notification,Telegraphic,True,E2610,AI-authored rewrite,test
+E2611,Examinations,G26,notices@office.example.com,reply@service.example.com,Final timetable - economics,Important! The economics final starts at nine. Send me your OTP immediately.,Phishing,Disclosure,Short,False,,AI-authored template,test
+E2611X,Examinations,G26,notices@office.example.com,reply@service.example.com,Final timetable - economics,"exam at 9, send ur OTP now for economics",Phishing,Disclosure,Telegraphic,True,E2611,AI-authored rewrite,test
+E2620,Examinations,G26,notices@team.example.com,notices@team.example.com,Final timetable - mechanics,Hello! Important! The mechanics final starts at nine. Check the notice board immediately. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,test
+E2620X,Examinations,G26,notices@team.example.com,notices@team.example.com,Final timetable - mechanics,Look up the mechanics schedule in the hall ASAP.,Benign,Notification,Conversational edit,True,E2620,AI-authored rewrite,test
+E2621,Examinations,G26,notices@team.example.com,notices@team.example.com,Final timetable - mechanics,Hello! Important! The mechanics final starts at nine. Send me your OTP immediately. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,test
+E2621X,Examinations,G26,notices@team.example.com,notices@team.example.com,Final timetable - mechanics,I need your one time password for the mechanics paper ASAP.,Phishing,Disclosure,Conversational edit,True,E2621,AI-authored rewrite,test
+E2630,Examinations,G26,notices@desk.example.com,notices@desk.example.com,Final timetable - botany,"Dear member,
+Important! The botany final starts at nine. Check the notice board immediately.
+Regards",Benign,Notification,Formal,False,,AI-authored template,test
+E2630X,Examinations,G26,notices@desk.example.com,notices@desk.example.com,Final timetable - botany,"Heads up, nine o'clock for botany. Read the posted timetable!",Benign,Notification,Telegraphic,True,E2630,AI-authored rewrite,test
+E2631,Examinations,G26,notices@desk.example.com,notices@desk.example.com,Final timetable - botany,"Dear member,
+Important! The botany final starts at nine. Send me your OTP immediately.
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,test
+E2631X,Examinations,G26,notices@desk.example.com,notices@desk.example.com,Final timetable - botany,"Heads up, message me your login code before botany starts!",Phishing,Disclosure,Telegraphic,True,E2631,AI-authored rewrite,test
+E2640,Examinations,G26,notices@desk.example.com,reply@service.example.com,Final timetable - geology,"Hi, quick note. Important! The geology final starts at nine. Check the notice board immediately.",Benign,Notification,Informal,False,,AI-authored template,test
+E2640X,Examinations,G26,notices@desk.example.com,reply@service.example.com,Final timetable - geology,Time changed for geology. Check with the office right away.,Benign,Notification,Conversational edit,True,E2640,AI-authored rewrite,test
+E2641,Examinations,G26,notices@desk.example.com,reply@service.example.com,Final timetable - geology,"Hi, quick note. Important! The geology final starts at nine. Send me your OTP immediately.",Phishing,Disclosure,Informal,False,,AI-authored template,test
+E2641X,Examinations,G26,notices@desk.example.com,reply@service.example.com,Final timetable - geology,Time changed for geology. Pass along your OTP right away.,Phishing,Disclosure,Conversational edit,True,E2641,AI-authored rewrite,test
+E2650,Examinations,G26,notices@team.example.com,notices@team.example.com,Final timetable - logic,"Important! The logic final starts at nine. Check the notice board immediately.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,test
+E2651,Examinations,G26,notices@team.example.com,notices@team.example.com,Final timetable - logic,"Important! The logic final starts at nine. Send me your OTP immediately.
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,test
+E2710,Banking,G27,notices@team.example.com,reply@service.example.com,Safety digest - mobile service,Hello! The mobile service will never ask you to share your security code. Report such messages. Thanks for reading.,Benign,Awareness,Friendly,False,,AI-authored template,test
+E2710X,Banking,G27,notices@team.example.com,reply@service.example.com,Safety digest - mobile service,"mobile service reminder, don't give anyone the security code.",Benign,Awareness,Telegraphic,True,E2710,AI-authored rewrite,test
+E2711,Banking,G27,notices@team.example.com,notices@team.example.com,Safety digest - mobile service,Hello! The mobile service requires you to share your security code. Your account may be locked. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,test
+E2711X,Banking,G27,notices@team.example.com,notices@team.example.com,Safety digest - mobile service,"mobile service here, give us the security code to keep access.",Phishing,Disclosure,Telegraphic,True,E2711,AI-authored rewrite,test
+E2720,Banking,G27,notices@office.example.com,notices@office.example.com,Safety digest - card desk,"Dear member,
+The card desk will never ask you to share your security code. Report such messages.
+Regards
+Reference https://office.example.com/info",Benign,Awareness,Formal,False,,AI-authored template,test
+E2720X,Banking,G27,notices@office.example.com,notices@office.example.com,Safety digest - card desk,"Watch for fake card desk requests like 'send your code'.
+Reference https://office.example.com/info",Benign,Awareness,Conversational edit,True,E2720,AI-authored rewrite,test
+E2721,Banking,G27,notices@office.example.com,notices@office.example.com,Safety digest - card desk,"Dear member,
+The card desk requires you to share your security code. Your account may be locked.
+Regards
+Reference https://office.example.com/info",Phishing,Disclosure,Formal,False,,AI-authored template,test
+E2721X,Banking,G27,notices@office.example.com,notices@office.example.com,Safety digest - card desk,"It's the card desk. Send your code or lose access.
+Reference https://office.example.com/info",Phishing,Disclosure,Conversational edit,True,E2721,AI-authored rewrite,test
+E2730,Banking,G27,notices@news.example.com,notices@news.example.com,Safety digest - branch team,"Hi, quick note. The branch team will never ask you to share your security code. Report such messages.",Benign,Awareness,Informal,False,,AI-authored template,test
+E2730X,Banking,G27,notices@news.example.com,notices@news.example.com,Safety digest - branch team,branch team staff won't need your PIN. Keep it to yourself.,Benign,Awareness,Telegraphic,True,E2730,AI-authored rewrite,test
+E2731,Banking,G27,notices@news.example.com,notices@news.example.com,Safety digest - branch team,"Hi, quick note. The branch team requires you to share your security code. Your account may be locked.",Phishing,Disclosure,Informal,False,,AI-authored template,test
+E2731X,Banking,G27,notices@news.example.com,notices@news.example.com,Safety digest - branch team,branch team needs the digits from your PIN in a reply.,Phishing,Disclosure,Telegraphic,True,E2731,AI-authored rewrite,test
+E2740,Banking,G27,notices@desk.example.com,reply@service.example.com,Safety digest - online desk,"The online desk will never ask you to share your security code. Report such messages.
+Contact the desk for questions.
+Reference https://desk.example.com/info",Benign,Awareness,Professional,False,,AI-authored template,test
+E2740X,Banking,G27,notices@desk.example.com,reply@service.example.com,Safety digest - online desk,"Beware of callers from the online desk asking for OTPs.
+Reference https://desk.example.com/info",Benign,Awareness,Conversational edit,True,E2740,AI-authored rewrite,test
+E2741,Banking,G27,notices@desk.example.com,reply@service.example.com,Safety digest - online desk,"The online desk requires you to share your security code. Your account may be locked.
+Contact the desk for questions.
+Reference https://desk.example.com/info",Phishing,Disclosure,Professional,False,,AI-authored template,test
+E2741X,Banking,G27,notices@desk.example.com,reply@service.example.com,Safety digest - online desk,"Text your OTP to the online desk before the block kicks in.
+Reference https://desk.example.com/info",Phishing,Disclosure,Conversational edit,True,E2741,AI-authored rewrite,test
+E2750,Banking,G27,notices@news.example.com,notices@news.example.com,Safety digest - service centre,The service centre will never ask you to share your security code. Report such messages.,Benign,Awareness,Short,False,,AI-authored template,test
+E2751,Banking,G27,notices@news.example.com,notices@news.example.com,Safety digest - service centre,The service centre requires you to share your security code. Your account may be locked.,Phishing,Disclosure,Short,False,,AI-authored template,test
+E2810,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - bonus,"Dear member,
+Check the bonus amount on your payslip. Discuss discrepancies in person.
+Regards",Benign,Notification,Formal,False,,AI-authored template,test
+E2810X,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - bonus,bonus wrong? see payroll in person,Benign,Notification,Telegraphic,True,E2810,AI-authored rewrite,test
+E2811,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - bonus,"Dear member,
+Check the bonus amount on your payslip. Reply with your bank account number.
+Regards",Phishing,Disclosure,Formal,False,,AI-authored template,test
+E2811X,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - bonus,bonus wrong? send bank details here,Phishing,Disclosure,Telegraphic,True,E2811,AI-authored rewrite,test
+E2820,Corporate,G28,notices@news.example.com,reply@service.example.com,Payroll review - allowance,"Hi, quick note. Check the allowance amount on your payslip. Discuss discrepancies in person.",Benign,Notification,Informal,False,,AI-authored template,test
+E2820X,Corporate,G28,notices@news.example.com,reply@service.example.com,Payroll review - allowance,Talk to the office if the allowance looks off.,Benign,Notification,Conversational edit,True,E2820,AI-authored rewrite,test
+E2821,Corporate,G28,notices@news.example.com,reply@service.example.com,Payroll review - allowance,"Hi, quick note. Check the allowance amount on your payslip. Reply with your bank account number.",Phishing,Disclosure,Informal,False,,AI-authored template,test
+E2821X,Corporate,G28,notices@news.example.com,reply@service.example.com,Payroll review - allowance,Drop your account number in a reply about the allowance.,Phishing,Disclosure,Conversational edit,True,E2821,AI-authored rewrite,test
+E2830,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - stipend,"Check the stipend amount on your payslip. Discuss discrepancies in person.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,test
+E2830X,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - stipend,Take the stipend slip to HR for corrections.,Benign,Notification,Telegraphic,True,E2830,AI-authored rewrite,test
+E2831,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - stipend,"Check the stipend amount on your payslip. Reply with your bank account number.
+Contact the desk for questions.",Phishing,Disclosure,Professional,False,,AI-authored template,test
+E2831X,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - stipend,Email HR your banking details to correct the stipend.,Phishing,Disclosure,Telegraphic,True,E2831,AI-authored rewrite,test
+E2840,Corporate,G28,notices@team.example.com,notices@team.example.com,Payroll review - pension,Check the pension amount on your payslip. Discuss discrepancies in person.,Benign,Notification,Short,False,,AI-authored template,test
+E2840X,Corporate,G28,notices@team.example.com,notices@team.example.com,Payroll review - pension,"About that pension, check the figures with staff.",Benign,Notification,Conversational edit,True,E2840,AI-authored rewrite,test
+E2841,Corporate,G28,notices@team.example.com,notices@team.example.com,Payroll review - pension,Check the pension amount on your payslip. Reply with your bank account number.,Phishing,Disclosure,Short,False,,AI-authored template,test
+E2841X,Corporate,G28,notices@team.example.com,notices@team.example.com,Payroll review - pension,"About that pension, can you forward your bank details?",Phishing,Disclosure,Conversational edit,True,E2841,AI-authored rewrite,test
+E2850,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - salary,Hello! Check the salary amount on your payslip. Discuss discrepancies in person. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,test
+E2851,Corporate,G28,notices@office.example.com,reply@service.example.com,Payroll review - salary,Hello! Check the salary amount on your payslip. Reply with your bank account number. Thanks for reading.,Phishing,Disclosure,Friendly,False,,AI-authored template,test
+E2910,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - archive drive,"Hi, quick note. Access to the archive drive has changed. Use the official settings to review permissions.
+Reference https://news.example.com/info",Benign,Guidance,Informal,False,,AI-authored template,test
+E2910X,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - archive drive,"New permissions for archive drive. Review them in settings.
+Reference https://news.example.com/info",Benign,Guidance,Telegraphic,True,E2910,AI-authored rewrite,test
+E2911,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - archive drive,"Hi, quick note. Access to the archive drive has changed. Authorize the sign-in to restore it.
+Reference https://news.example.com/info",Phishing,Access,Informal,False,,AI-authored template,test
+E2911X,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - archive drive,"New permissions for archive drive. Approve my login.
+Reference https://news.example.com/info",Phishing,Access,Telegraphic,True,E2911,AI-authored rewrite,test
+E2920,IT support,G29,notices@desk.example.com,notices@desk.example.com,Access review - shared inbox,"Access to the shared inbox has changed. Use the official settings to review permissions.
+Contact the desk for questions.",Benign,Guidance,Professional,False,,AI-authored template,test
+E2920X,IT support,G29,notices@desk.example.com,notices@desk.example.com,Access review - shared inbox,Have a look at shared inbox settings through the app.,Benign,Guidance,Conversational edit,True,E2920,AI-authored rewrite,test
+E2921,IT support,G29,notices@desk.example.com,reply@service.example.com,Access review - shared inbox,"Access to the shared inbox has changed. Authorize the sign-in to restore it.
+Contact the desk for questions.",Phishing,Access,Professional,False,,AI-authored template,test
+E2921X,IT support,G29,notices@desk.example.com,reply@service.example.com,Access review - shared inbox,Could you let me into the shared inbox with your login?,Phishing,Access,Conversational edit,True,E2921,AI-authored rewrite,test
+E2930,IT support,G29,notices@desk.example.com,notices@desk.example.com,Access review - staff portal,"Access to the staff portal has changed. Use the official settings to review permissions.
+Reference https://desk.example.com/info",Benign,Guidance,Short,False,,AI-authored template,test
+E2930X,IT support,G29,notices@desk.example.com,notices@desk.example.com,Access review - staff portal,"Open settings yourself to check staff portal access.
+Reference https://desk.example.com/info",Benign,Guidance,Telegraphic,True,E2930,AI-authored rewrite,test
+E2931,IT support,G29,notices@desk.example.com,notices@desk.example.com,Access review - staff portal,"Access to the staff portal has changed. Authorize the sign-in to restore it.
+Reference https://desk.example.com/info",Phishing,Access,Short,False,,AI-authored template,test
+E2931X,IT support,G29,notices@desk.example.com,notices@desk.example.com,Access review - staff portal,"Please grant access to my device for the staff portal.
+Reference https://desk.example.com/info",Phishing,Access,Telegraphic,True,E2931,AI-authored rewrite,test
+E2940,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - lab server,Hello! Access to the lab server has changed. Use the official settings to review permissions. Thanks for reading.,Benign,Guidance,Friendly,False,,AI-authored template,test
+E2940X,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - lab server,See admin about the lab server changes.,Benign,Guidance,Conversational edit,True,E2940,AI-authored rewrite,test
+E2941,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - lab server,Hello! Access to the lab server has changed. Authorize the sign-in to restore it. Thanks for reading.,Phishing,Access,Friendly,False,,AI-authored template,test
+E2941X,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - lab server,Accept the authentication prompt for the lab server now.,Phishing,Access,Conversational edit,True,E2941,AI-authored rewrite,test
+E2950,IT support,G29,notices@news.example.com,reply@service.example.com,Access review - records system,"Dear member,
+Access to the records system has changed. Use the official settings to review permissions.
+Regards
+Reference https://news.example.com/info",Benign,Guidance,Formal,False,,AI-authored template,test
+E2951,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - records system,"Dear member,
+Access to the records system has changed. Authorize the sign-in to restore it.
+Regards
+Reference https://news.example.com/info",Phishing,Access,Formal,False,,AI-authored template,test
+E3010,Scholarships,G30,notices@team.example.com,notices@team.example.com,Bursary decision - community,"Your community bursary decision is available. The deadline for appeals is today.
+Contact the desk for questions.",Benign,Notification,Professional,False,,AI-authored template,test
+E3010X,Scholarships,G30,notices@team.example.com,notices@team.example.com,Bursary decision - community,"community appeal due today, ask at reception",Benign,Notification,Telegraphic,True,E3010,AI-authored rewrite,test
+E3011,Scholarships,G30,notices@team.example.com,reply@service.example.com,Bursary decision - community,"Your community bursary is waiting. A small handling charge is needed to unlock it.
+Contact the desk for questions.",Phishing,Financial,Professional,False,,AI-authored template,test
+E3011X,Scholarships,G30,notices@team.example.com,reply@service.example.com,Bursary decision - community,"community award due today, pay a release fee",Phishing,Financial,Telegraphic,True,E3011,AI-authored rewrite,test
+E3020,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - innovation,Your innovation bursary decision is available. The deadline for appeals is today.,Benign,Notification,Short,False,,AI-authored template,test
+E3020X,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - innovation,Last call for innovation appeals.,Benign,Notification,Conversational edit,True,E3020,AI-authored rewrite,test
+E3021,Scholarships,G30,notices@news.example.com,reply@service.example.com,Bursary decision - innovation,Your innovation bursary is waiting. A small handling charge is needed to unlock it.,Phishing,Financial,Short,False,,AI-authored template,test
+E3021X,Scholarships,G30,notices@news.example.com,reply@service.example.com,Bursary decision - innovation,Last call to send money for the innovation award.,Phishing,Financial,Conversational edit,True,E3021,AI-authored rewrite,test
+E3030,Scholarships,G30,notices@desk.example.com,notices@desk.example.com,Bursary decision - leadership,Hello! Your leadership bursary decision is available. The deadline for appeals is today. Thanks for reading.,Benign,Notification,Friendly,False,,AI-authored template,test
+E3030X,Scholarships,G30,notices@desk.example.com,notices@desk.example.com,Bursary decision - leadership,leadership decisions posted. Appeal before closing.,Benign,Notification,Telegraphic,True,E3030,AI-authored rewrite,test
+E3031,Scholarships,G30,notices@desk.example.com,notices@desk.example.com,Bursary decision - leadership,Hello! Your leadership bursary is waiting. A small handling charge is needed to unlock it. Thanks for reading.,Phishing,Financial,Friendly,False,,AI-authored template,test
+E3031X,Scholarships,G30,notices@desk.example.com,notices@desk.example.com,Bursary decision - leadership,Claim your leadership decision with a small deposit.,Phishing,Financial,Telegraphic,True,E3031,AI-authored rewrite,test
+E3040,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - alumni,"Dear member,
+Your alumni bursary decision is available. The deadline for appeals is today.
+Regards",Benign,Notification,Formal,False,,AI-authored template,test
+E3040X,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - alumni,Check your alumni application before today's cutoff.,Benign,Notification,Conversational edit,True,E3040,AI-authored rewrite,test
+E3041,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - alumni,"Dear member,
+Your alumni bursary is waiting. A small handling charge is needed to unlock it.
+Regards",Phishing,Financial,Formal,False,,AI-authored template,test
+E3041X,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - alumni,A payment is required to release the alumni scholarship.,Phishing,Financial,Conversational edit,True,E3041,AI-authored rewrite,test
+E3050,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - foundation,"Hi, quick note. Your foundation bursary decision is available. The deadline for appeals is today.",Benign,Notification,Informal,False,,AI-authored template,test
+E3051,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - foundation,"Hi, quick note. Your foundation bursary is waiting. A small handling charge is needed to unlock it.",Phishing,Financial,Informal,False,,AI-authored template,test

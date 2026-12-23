@@ -1,0 +1,27 @@
+{
+  "trained": "2026-12-23T07:10:03.743203+00:00",
+  "version": "1.0.0-20261223071003",
+  "dataset": "92103dc2cafb",
+  "sklearn": "1.8.0",
+  "seed": 26,
+  "models": {
+    "baseline": {
+      "threshold": 0.47,
+      "validation_f1": 0.847457627118644,
+      "sha256": "7c0d78c408fad30cd546bf6e32c0c9f8cb065cc7f6d9bfdedf0068314ddaea71"
+    },
+    "hybrid": {
+      "threshold": 0.5,
+      "validation_f1": 1.0,
+      "sha256": "ab32bc9c959ce53dc0a15751e41dd65fbe64b76884c48f46983ce5444253f97e"
+    }
+  },
+  "split_counts": {
+    "train": 200,
+    "test": 90,
+    "validation": 50
+  },
+  "grouping": "Fixed disjoint template families",
+  "selection": "Best validation F1 on thresholds 0.01 to 0.99, ties closest to 0.50",
+  "config": "word 1-2, char_wb 3-5, sublinear TF-IDF, optional binary flags, liblinear L2 C=1"
+}

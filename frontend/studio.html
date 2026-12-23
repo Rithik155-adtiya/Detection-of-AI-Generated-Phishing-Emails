@@ -1,0 +1,351 @@
+<script>
+/* All interactions are local. No message text or field values are read. */
+(() => {
+  const root = document.querySelector('[data-testid="stMain"]');
+  if (!root || root.dataset.studio) return;
+  root.dataset.studio = "active";
+  try{CSS.registerProperty({name:"--arc",syntax:"\x3cangle>",inherits:false,initialValue:"9deg"})}catch{}
+  const system = matchMedia("(prefers-reduced-motion: reduce)");
+  const reduced = () => system.matches || getComputedStyle(document.documentElement).getPropertyValue("--still").trim() === "1";
+  const q = selector => root.querySelector(selector);
+  function travel(element, instant=false) {
+    if (!element) return;
+    const y = element.getBoundingClientRect().top + root.scrollTop;
+    root.scrollTo({top:Math.max(0,y-(innerWidth <= 920 ? 82 : 100)),behavior:instant || reduced() ? "instant" : "smooth"});
+  }
+  let destination = "", page = "", scene = null;
+  root.addEventListener("click",event => {
+    const item = event.target.closest("a.launch, a.cue, a.brand, .st-key-nav0 button, button");
+    if (!item) return;
+    if (item.closest(".st-key-nav0") || item.textContent.includes("Load into scanner") || item.textContent.includes("Open scanner")) {
+      if(q(".hero")) travel(q(".head")); else destination = "scan";
+    } else if (item.matches("a.brand")) {
+      event.preventDefault();
+      if (q(".hero")) travel(q(".hero"));
+      else { q(".st-key-nav0 button")?.click(); destination = "home"; }
+    } else if (item.matches("a.launch, a.cue")) {
+      event.preventDefault();
+      if (item.hash === "#scanner") travel(q(".head"));
+      else q(".st-key-nav1 button")?.click();
+    }
+  });
+  root.addEventListener("scroll",() => root.classList.toggle("scrolled",root.scrollTop>16),{passive:true});
+  const dock = q(".st-key-dock");
+  dock?.addEventListener("pointermove", e => {
+    if (e.pointerType!=="mouse" || reduced()) return;
+    const box = dock.getBoundingClientRect();
+    dock.style.setProperty("--light-x", (e.clientX-box.left)+"px");
+    dock.style.setProperty("--light-y", (e.clientY-box.top)+"px");
+  });
+  dock?.addEventListener("pointerleave",()=>dock.style.removeProperty("--light-x"));
+
+  // A continuously deformed light field. The bright seam and soft reflected folds
+  // share coordinates so they move together. The poster remains if WebGL is off.
+  function silk(host) {
+    const canvas = document.createElement("canvas");
+    const gl = canvas.getContext("webgl",{alpha:false,antialias:false,depth:false,powerPreference:"low-power"});
+    if (!gl) return {host,stop(){},refresh(){}};
+    const program = gl.createProgram();
+    function shader(type, src) {
+      const part=gl.createShader(type);
+      gl.shaderSource(part,src); gl.compileShader(part);
+      if (!gl.getShaderParameter(part,gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(part));
+      gl.attachShader(program,part); gl.deleteShader(part);
+    }
+    shader(gl.VERTEX_SHADER, "attribute vec2 p;varying vec2 uv;void main(){uv=vec2(.5+.5*p.x,.5-.5*p.y);gl_Position=vec4(p,0.,1.);}");
+    shader(gl.FRAGMENT_SHADER, `
+      precision highp float;
+      varying vec2 uv;
+      uniform float t, narrow;
+      uniform vec2 offset;
+      float beam(float v, float w){float d=v/w;return exp(-d*d);}
+      float speckle(vec2 co){return fract(52.982*fract(dot(co,vec2(.06711056,.00583715))))-.5;}
+      void main(){
+        vec2 p=uv+offset;
+        p.x=mix(p.x,.085+.78*p.x,narrow);
+        float x=p.x, y=p.y;
+        float time=t*.57;
+        float X=x+.023*sin(12.*y+time)+.022*cos(7.*y-1.1*time)+.01*sin(24.*y+6.*x+time);
+        float Y=y+.034*cos(11.*X-1.2*time)+.021*sin(21.*X+7.*y+time)+.011*cos(29.*X-10.*y-time);
+        X+=.022*sin(18.*Y+12.*X+.9*time)*beam(x-.36,.28)+.03*cos(9.*Y-12.*X+time)*beam(x-.15,.24);
+        Y+=.016*cos(31.*X+time+6.*Y)+.05*sin(15.*X+13.*Y-time*.8)*beam(x-.78,.25);
+        float d=Y-.14-1.70*X+0.91*X*X+.022*sin(time+X*9.)+.015*sin(15.*Y-time);
+        float f=d+.024*sin(16.*X+5.*Y+time);
+        float l=1.-smoothstep(.03,.34,X);
+        float cap=smoothstep(.055,.22,Y+.035*sin(15.*X+time));
+        float velvet=beam(f-.039,.184)+.72*beam(f+.097,.075)-.88*beam(f-.11,.049);
+        float bounce=beam(d-.25+.048*cos(15.*X-time),.08)*(.6+.24*sin(12.*Y+time));
+        float edge=beam(X-.128-.03*sin(Y*11.+time),.046)*beam(Y-.29,.14);
+        float wash=cap*l*max(0.,velvet*.86+bounce+edge*.62);
+        wash+=beam(X-.06,.175)*beam(Y-.45,.3)*.19;
+        float width=.0034+.0025*(1.+cos(19.*X+time))+.013*beam(X-.09,.073);
+        float shine=beam(d,width)+.44*beam(d,width*2.7)+.28*beam(d,.049);
+        shine*=smoothstep(.05,.18,Y)*(1.-smoothstep(.25,.75,X))*(.68+.27*cos(11.*Y+time));
+        float w=Y-1.02+.46*X*X-.055*cos(8.*X+time);
+        float right=smoothstep(.45,1.15,X)*(.56*beam(w-.08,.095)+.24*beam(w+.1,.055)+.27*beam(w,.25));
+        right+=beam(w+.074,.03)*beam(X-.67,.13)*.18;
+        float value=wash*.84+shine*(.48+.48*smoothstep(.1,.23,x))+right;
+        value*=1.-.82*beam(x-.287,.104)*beam(y-.306,.145);
+        value+=.22*beam(w-.12,.032)*smoothstep(.55,.94,X);
+        value=1.48*(1.-exp(-value*.91));
+        value*=mix(1.,.57,narrow)*(1.-.83*beam(x-.5,.28)*beam(y-.405,.27));
+        vec3 base=vec3(.056,.055,.054)+vec3(.042,.041,.039)*beam(x-.82,.34)*beam(y-.08,.48);
+        vec3 hue=mix(vec3(.72,.425,.20),vec3(1.,.86,.60),smoothstep(.035,.94,value));
+        vec3 c=base+hue*value*.91;
+        c=mix(c,vec3(1.,.963,.819),smoothstep(1.,1.7,value));
+        c+=.023*speckle(gl_FragCoord.xy);
+        gl_FragColor=vec4(c,1.);
+      }`);
+    gl.linkProgram(program);
+    if (!gl.getProgramParameter(program,gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(program));
+    gl.useProgram(program);
+    const buf=gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+    const loc=gl.getAttribLocation(program,"p");
+    gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+    const u=name => gl.getUniformLocation(program,name);
+    const timer=u("t"), mobile=u("narrow"), shift=u("offset");
+    let last=0, frame=0, clock=0, visible=true, x=0,y=0,tx=0,ty=0, paused=reduced(), disposed=false;
+    function draw(now){
+      if(disposed) return;
+      if (now-last>32 || !last) {
+        if(last && !paused) clock+=Math.min(now-last,100)*.001;
+        last=now;x+=(tx-x)*.06;y+=(ty-y)*.06;
+        gl.uniform1f(timer,clock);
+        gl.uniform2f(shift,x,y);
+        gl.drawArrays(gl.TRIANGLES,0,3);
+      }
+      if (visible && !paused && !document.hidden) frame=requestAnimationFrame(draw);
+    }
+    function refresh(){
+      if(disposed) return;
+      cancelAnimationFrame(frame);last=0;paused=reduced();
+      const ratio=Math.min(devicePixelRatio,1520/Math.max(host.clientWidth,1));
+      canvas.width=Math.round(host.clientWidth*ratio);canvas.height=Math.round(host.clientHeight*ratio);
+      gl.viewport(0,0,canvas.width,canvas.height);
+      gl.uniform1f(mobile,Math.max(0,Math.min(1,(920-host.clientWidth)/480)));
+      draw(performance.now());
+    }
+    function follow(e){
+      if(e.pointerType!=="mouse" || paused) return;
+      tx=(e.clientX/innerWidth-.5)*.065;ty=(e.clientY/innerHeight-.5)*.07;
+    }
+    const visibility=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;refresh()});
+    // Do canvas writes outside the ResizeObserver delivery phase.
+    let resizeFrame=0;
+    const resize=new ResizeObserver(()=>{
+      cancelAnimationFrame(resizeFrame);
+      resizeFrame=requestAnimationFrame(refresh);
+    });
+    visibility.observe(host);resize.observe(host);
+    window.addEventListener("pointermove",follow,{passive:true});
+    document.addEventListener("visibilitychange",refresh);
+    canvas.addEventListener("webglcontextlost",()=>canvas.remove());
+    host.appendChild(canvas);refresh();
+    return {host,refresh, get paused(){return paused},stop(){
+      disposed=true;cancelAnimationFrame(frame);
+      resize.disconnect();cancelAnimationFrame(resizeFrame);visibility.disconnect();
+      window.removeEventListener("pointermove",follow);
+      document.removeEventListener("visibilitychange",refresh);
+      gl.deleteBuffer(buf);gl.deleteProgram(program);canvas.remove();
+      gl.getExtension("WEBGL_lose_context")?.loseContext();
+    }};
+  }
+  // Split only our static heading. Keep a single accessible title for screen readers.
+  function enterTitle(){
+    const title=q(".hero h1");
+    if(!title || title.dataset.split)return;
+    const lines=Array.from(title.childNodes).filter(n=>n.nodeType===3).map(n=>n.textContent);
+    if(lines.length!==2)return;
+    title.dataset.split="true";
+    title.setAttribute("aria-label",lines.join(" "));
+    let index=0;
+    const fragments=lines.map(line=>{
+      const row=document.createElement("span");
+      row.className="headline-line";
+      row.setAttribute("aria-hidden","true");
+      for(const word of line.split(" ")){
+        const span=document.createElement("span");
+        span.textContent=word;
+        span.style.setProperty("--idx",index++);
+        if(row.childNodes.length)row.append(" ");
+        row.append(span);
+      }
+      return row;
+    });
+    title.replaceChildren(...fragments);
+  }
+  // Callbacks continue to belong to the native buttons.
+  root.addEventListener("click",event=>{
+    if(innerWidth<=830 && event.target.closest(".st-key-samples button"))travel(q(".head"));
+    if(!allowMotion)return;
+    if(event.target.closest(".st-key-analyzeOne,.st-key-analyzeTwo")){
+      root.querySelectorAll(".st-key-compose,.st-key-originalBox,.st-key-editedBox").forEach(el=>{
+        el.classList.add("pulse");
+        setTimeout(()=>el.classList.remove("pulse"),860);
+      });
+    }
+    if(event.target.closest(".st-key-swapPair")){
+      [q(".st-key-originalBox"),q(".st-key-editedBox")].forEach((box,i)=>{
+        const d=(i?1:-1)*(innerWidth>640?40:20);
+        const axis=innerWidth>640?"translateX":"translateY";
+        box?.animate([{transform:"none"},{transform:axis+"("+-d+"px)",opacity:.3,offset:.48},
+          {transform:axis+"("+d+"px)",opacity:.3,offset:.52},{transform:"none"}],
+          {duration:550,easing:"ease-in-out"});
+      });
+    }
+  });
+  const lens=document.createElement("div");
+  lens.className="cursor-lens";
+  lens.setAttribute("aria-hidden","true");
+  document.body.append(lens);
+  let pointerFrame=0, targetX=0, targetY=0, cx=0,cy=0,over=null,magnet=null,spot=null;
+  let allowMotion=!reduced(), idleTimer=0;
+  function pointerStep(){
+    const dx=targetX-cx, dy=targetY-cy;
+    cx+=dx*.26;cy+=dy*.26;
+    const stretch=Math.min(.6,Math.hypot(dx,dy)*.006);
+    lens.style.transform="translate3d("+cx+"px,"+cy+"px,0) rotate("+Math.atan2(dy,dx)+"rad) scale("+(1+stretch)+","+(1-stretch*.6)+")";
+    pointerFrame=Math.abs(dx)+Math.abs(dy)>.3?requestAnimationFrame(pointerStep):0;
+  }
+  function clearMagnet(){
+    if(magnet){magnet.style.removeProperty("translate");magnet=null}
+    if(spot){spot.style.removeProperty("--px");spot=null}
+  }
+  function hidePointer(){
+    lens.classList.remove("tracking");
+    clearMagnet();
+  }
+  const surfaces=".st-key-compose,.st-key-samples,.st-key-verdict,.st-key-editedBox,.st-key-originalBox,.st-key-left,.st-key-right,.st-key-tray,.st-key-surface,.st-key-details,.st-key-plotA,.st-key-plotB,.st-key-plot,[data-testid=stMetric]";
+  root.addEventListener("pointermove",e=>{
+    if(e.pointerType!=="mouse" || !allowMotion || e.target.closest("textarea,input,[contenteditable=true],[data-baseweb=base-input],[data-testid=stDataFrame]")){
+      hidePointer();return
+    }
+    clearTimeout(idleTimer);
+    idleTimer=setTimeout(hidePointer,1150);
+    targetX=e.clientX;targetY=e.clientY;
+    if(!lens.classList.contains("tracking")){cx=targetX;cy=targetY;lens.classList.add("tracking")}
+    over=e.target.closest("button,a,summary,[role=button]");
+    lens.classList.toggle("hot",!!over);
+    if(!pointerFrame)pointerFrame=requestAnimationFrame(pointerStep);
+    const item=e.target.closest(".launch,.brand,.st-key-preferences button,.st-key-actions button,.st-key-pairActions button");
+    if(item!==magnet)clearMagnet();
+    if(item){
+      const box=item.getBoundingClientRect();
+      magnet=item;
+      item.style.translate=((e.clientX-box.left-box.width/2)*.14)+"px "+((e.clientY-box.top-box.height/2)*.23)+"px";
+    }
+    const surface=e.target.closest(surfaces);
+    if(spot && spot!==surface)spot.style.removeProperty("--px");
+    spot=surface;
+    if(spot){
+      const box=spot.getBoundingClientRect();
+      spot.style.setProperty("--px",e.clientX-box.left+"px");
+      spot.style.setProperty("--py",e.clientY-box.top+"px");
+    }
+  },{passive:true});
+  root.addEventListener("pointerleave",hidePointer);
+  window.addEventListener("blur",hidePointer);
+  root.addEventListener("pointerdown",e=>{
+    if(!allowMotion || e.target.closest("input,textarea,[data-testid=stDataFrame]"))return;
+    const wave=document.createElement("div");
+    wave.className="tap-wave";
+    wave.style.left=e.clientX+"px";wave.style.top=e.clientY+"px";
+    document.body.append(wave);
+    wave.animate([{transform:"scale(.1)",opacity:1},{transform:"scale(1)",opacity:0}],{duration:630,easing:"cubic-bezier(.1,.62,.3,1)"}).finished.then(()=>wave.remove());
+  });
+  function moveTab(item){
+    const nav=q(".st-key-dock");
+    if(!nav || !item)return;
+    const n=nav.getBoundingClientRect(),b=item.getBoundingClientRect();
+    if(!b.width)return;
+    nav.style.setProperty("--tab-x",(b.left-n.left-1)+"px");
+    nav.style.setProperty("--tab-w",b.width+"px");
+    nav.style.setProperty("--tab-y",(b.top-n.top-1)+"px");
+    nav.style.setProperty("--tab-h",b.height+"px");
+    nav.classList.add("has-tab");
+  }
+  const updateTab=()=>moveTab(q(".st-key-dock button[kind=primary]"));
+  root.addEventListener("pointerover",e=>{
+    const item=e.target.closest(".st-key-dock button");
+    if(item && allowMotion && e.pointerType==="mouse")moveTab(item);
+  });
+  root.addEventListener("pointerout",e=>{
+    if(e.target.closest(".st-key-dock") && !e.relatedTarget?.closest?.(".st-key-dock"))updateTab();
+  });
+  root.addEventListener("focusin",e=>{
+    if(e.target.closest(".st-key-dock button"))moveTab(e.target.closest("button"))
+  });
+  root.addEventListener("focusout",updateTab);
+  window.addEventListener("resize",updateTab);
+  const sections=new IntersectionObserver(entries=>{
+    for(const entry of entries){
+      if(!entry.isIntersecting)continue;
+      const el=entry.target;
+      sections.unobserve(el);
+      if(allowMotion){
+        const delay=el.matches(".st-key-verdict,.st-key-editedBox,.st-key-right,.st-key-plotB")?100:0;
+        el.animate([{opacity:0,transform:"translateY(38px) scale(.98)"},{opacity:1,transform:"none"}],
+                 {duration:670,delay,easing:"cubic-bezier(.2,.72,.15,1)",fill:"backwards"});
+      }
+    }
+  },{threshold:0,rootMargin:"0px 0px -4% 0px"});
+  const observed=new WeakSet();
+  function revealSections(){
+    root.querySelectorAll(surfaces+",.head,.flow>div,.phrases>div,.comparison-summary,.st-key-samples .stButton").forEach(el=>{
+      if(!observed.has(el)){observed.add(el);sections.observe(el)}
+    });
+  }
+  let scrollFrame=0;
+  function depth(){
+    scrollFrame=0;
+    const hero=q(".hero");
+    if(!hero)return;
+    const progress=allowMotion ? Math.min(1,root.scrollTop/hero.clientHeight) : 0;
+    hero.style.setProperty("--depth",progress);
+    hero.style.setProperty("--lift",progress*hero.clientHeight+"px");
+  }
+  root.addEventListener("scroll",()=>{
+    if(!scrollFrame)scrollFrame=requestAnimationFrame(depth);
+    hidePointer();
+  },{passive:true});
+  function choreography(){
+    allowMotion=!reduced();
+    if(!allowMotion)hidePointer();
+    root.classList.toggle("still",!allowMotion);
+    if(!q(".st-key-dock:hover") || !q(".st-key-dock.has-tab"))updateTab();
+    enterTitle();revealSections();depth();
+  }
+  let pending=false, result=null;
+  function sync(){
+    pending=false;
+    const title=q(".head h1")?.textContent;
+    if(title && title!==page){
+      page=title;
+      const scan=destination==="scan" && title==="Email Scanner";
+      destination="";
+      if(scan) travel(q(".head"),true);
+      else root.scrollTop=0;
+      hidePointer();
+    }
+    choreography();
+    const host=q(".silk");
+    if(scene && (scene.host!==host || (scene.canvas && !scene.canvas.isConnected))){scene.stop();scene=null}
+    if(host && !scene){
+      try{scene=silk(host);scene.canvas=host.querySelector("canvas")}
+      catch(e){console.warn("Using still background",e);scene={host,stop(){},refresh(){}}}
+    }else if(scene && scene.paused!==undefined && reduced()!==scene.paused)scene.refresh();
+    const verdict=q(".st-key-verdict [data-testid=stDownloadButton]") && q(".st-key-verdict .result");
+    if(verdict && verdict!==result){
+      // Finish laying out the report before measuring the scroll target.
+      requestAnimationFrame(()=>travel(q(innerWidth<=830 ? ".st-key-verdict" : ".head")));
+    }
+    result=verdict;
+  }
+  function queue(){if(!pending){pending=true;requestAnimationFrame(sync)}}
+  new MutationObserver(queue).observe(root,{childList:true,subtree:true,characterData:true});
+  system.addEventListener("change",queue);
+  queue();
+})();
+</script>

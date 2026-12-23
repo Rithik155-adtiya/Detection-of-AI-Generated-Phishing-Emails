@@ -1,0 +1,5 @@
+model,actual,predicted_benign,predicted_phishing
+baseline,Benign,35,10
+baseline,Phishing,4,41
+hybrid,Benign,45,0
+hybrid,Phishing,8,37

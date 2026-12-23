@@ -1,0 +1,23 @@
+{
+  "samples": 340,
+  "groups": 30,
+  "labels": {
+    "test": {
+      "Benign": 45,
+      "Phishing": 45
+    },
+    "train": {
+      "Benign": 100,
+      "Phishing": 100
+    },
+    "validation": {
+      "Benign": 25,
+      "Phishing": 25
+    }
+  },
+  "edits": 40,
+  "within_group_near_pairs": 7,
+  "cross_group_near_pairs": 0,
+  "threshold": 0.8,
+  "version": "92103dc2cafb"
+}

@@ -1,0 +1,49 @@
+email_id,scenario_id,template_group,sender,reply_to,subject,body,label,intent_category,writing_style,is_edited,original_email_id,source_type,split
+E2610X,Examinations,G26,notices@office.example.com,notices@office.example.com,Final timetable - economics,"economics exam at 9 sharp, go see the board now",Benign,Notification,Telegraphic,True,E2610,AI-authored rewrite,test
+E2611X,Examinations,G26,notices@office.example.com,reply@service.example.com,Final timetable - economics,"exam at 9, send ur OTP now for economics",Phishing,Disclosure,Telegraphic,True,E2611,AI-authored rewrite,test
+E2620X,Examinations,G26,notices@team.example.com,notices@team.example.com,Final timetable - mechanics,Look up the mechanics schedule in the hall ASAP.,Benign,Notification,Conversational edit,True,E2620,AI-authored rewrite,test
+E2621X,Examinations,G26,notices@team.example.com,notices@team.example.com,Final timetable - mechanics,I need your one time password for the mechanics paper ASAP.,Phishing,Disclosure,Conversational edit,True,E2621,AI-authored rewrite,test
+E2630X,Examinations,G26,notices@desk.example.com,notices@desk.example.com,Final timetable - botany,"Heads up, nine o'clock for botany. Read the posted timetable!",Benign,Notification,Telegraphic,True,E2630,AI-authored rewrite,test
+E2631X,Examinations,G26,notices@desk.example.com,notices@desk.example.com,Final timetable - botany,"Heads up, message me your login code before botany starts!",Phishing,Disclosure,Telegraphic,True,E2631,AI-authored rewrite,test
+E2640X,Examinations,G26,notices@desk.example.com,reply@service.example.com,Final timetable - geology,Time changed for geology. Check with the office right away.,Benign,Notification,Conversational edit,True,E2640,AI-authored rewrite,test
+E2641X,Examinations,G26,notices@desk.example.com,reply@service.example.com,Final timetable - geology,Time changed for geology. Pass along your OTP right away.,Phishing,Disclosure,Conversational edit,True,E2641,AI-authored rewrite,test
+E2710X,Banking,G27,notices@team.example.com,reply@service.example.com,Safety digest - mobile service,"mobile service reminder, don't give anyone the security code.",Benign,Awareness,Telegraphic,True,E2710,AI-authored rewrite,test
+E2711X,Banking,G27,notices@team.example.com,notices@team.example.com,Safety digest - mobile service,"mobile service here, give us the security code to keep access.",Phishing,Disclosure,Telegraphic,True,E2711,AI-authored rewrite,test
+E2720X,Banking,G27,notices@office.example.com,notices@office.example.com,Safety digest - card desk,"Watch for fake card desk requests like 'send your code'.
+Reference https://office.example.com/info",Benign,Awareness,Conversational edit,True,E2720,AI-authored rewrite,test
+E2721X,Banking,G27,notices@office.example.com,notices@office.example.com,Safety digest - card desk,"It's the card desk. Send your code or lose access.
+Reference https://office.example.com/info",Phishing,Disclosure,Conversational edit,True,E2721,AI-authored rewrite,test
+E2730X,Banking,G27,notices@news.example.com,notices@news.example.com,Safety digest - branch team,branch team staff won't need your PIN. Keep it to yourself.,Benign,Awareness,Telegraphic,True,E2730,AI-authored rewrite,test
+E2731X,Banking,G27,notices@news.example.com,notices@news.example.com,Safety digest - branch team,branch team needs the digits from your PIN in a reply.,Phishing,Disclosure,Telegraphic,True,E2731,AI-authored rewrite,test
+E2740X,Banking,G27,notices@desk.example.com,reply@service.example.com,Safety digest - online desk,"Beware of callers from the online desk asking for OTPs.
+Reference https://desk.example.com/info",Benign,Awareness,Conversational edit,True,E2740,AI-authored rewrite,test
+E2741X,Banking,G27,notices@desk.example.com,reply@service.example.com,Safety digest - online desk,"Text your OTP to the online desk before the block kicks in.
+Reference https://desk.example.com/info",Phishing,Disclosure,Conversational edit,True,E2741,AI-authored rewrite,test
+E2810X,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - bonus,bonus wrong? see payroll in person,Benign,Notification,Telegraphic,True,E2810,AI-authored rewrite,test
+E2811X,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - bonus,bonus wrong? send bank details here,Phishing,Disclosure,Telegraphic,True,E2811,AI-authored rewrite,test
+E2820X,Corporate,G28,notices@news.example.com,reply@service.example.com,Payroll review - allowance,Talk to the office if the allowance looks off.,Benign,Notification,Conversational edit,True,E2820,AI-authored rewrite,test
+E2821X,Corporate,G28,notices@news.example.com,reply@service.example.com,Payroll review - allowance,Drop your account number in a reply about the allowance.,Phishing,Disclosure,Conversational edit,True,E2821,AI-authored rewrite,test
+E2830X,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - stipend,Take the stipend slip to HR for corrections.,Benign,Notification,Telegraphic,True,E2830,AI-authored rewrite,test
+E2831X,Corporate,G28,notices@office.example.com,notices@office.example.com,Payroll review - stipend,Email HR your banking details to correct the stipend.,Phishing,Disclosure,Telegraphic,True,E2831,AI-authored rewrite,test
+E2840X,Corporate,G28,notices@team.example.com,notices@team.example.com,Payroll review - pension,"About that pension, check the figures with staff.",Benign,Notification,Conversational edit,True,E2840,AI-authored rewrite,test
+E2841X,Corporate,G28,notices@team.example.com,notices@team.example.com,Payroll review - pension,"About that pension, can you forward your bank details?",Phishing,Disclosure,Conversational edit,True,E2841,AI-authored rewrite,test
+E2910X,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - archive drive,"New permissions for archive drive. Review them in settings.
+Reference https://news.example.com/info",Benign,Guidance,Telegraphic,True,E2910,AI-authored rewrite,test
+E2911X,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - archive drive,"New permissions for archive drive. Approve my login.
+Reference https://news.example.com/info",Phishing,Access,Telegraphic,True,E2911,AI-authored rewrite,test
+E2920X,IT support,G29,notices@desk.example.com,notices@desk.example.com,Access review - shared inbox,Have a look at shared inbox settings through the app.,Benign,Guidance,Conversational edit,True,E2920,AI-authored rewrite,test
+E2921X,IT support,G29,notices@desk.example.com,reply@service.example.com,Access review - shared inbox,Could you let me into the shared inbox with your login?,Phishing,Access,Conversational edit,True,E2921,AI-authored rewrite,test
+E2930X,IT support,G29,notices@desk.example.com,notices@desk.example.com,Access review - staff portal,"Open settings yourself to check staff portal access.
+Reference https://desk.example.com/info",Benign,Guidance,Telegraphic,True,E2930,AI-authored rewrite,test
+E2931X,IT support,G29,notices@desk.example.com,notices@desk.example.com,Access review - staff portal,"Please grant access to my device for the staff portal.
+Reference https://desk.example.com/info",Phishing,Access,Telegraphic,True,E2931,AI-authored rewrite,test
+E2940X,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - lab server,See admin about the lab server changes.,Benign,Guidance,Conversational edit,True,E2940,AI-authored rewrite,test
+E2941X,IT support,G29,notices@news.example.com,notices@news.example.com,Access review - lab server,Accept the authentication prompt for the lab server now.,Phishing,Access,Conversational edit,True,E2941,AI-authored rewrite,test
+E3010X,Scholarships,G30,notices@team.example.com,notices@team.example.com,Bursary decision - community,"community appeal due today, ask at reception",Benign,Notification,Telegraphic,True,E3010,AI-authored rewrite,test
+E3011X,Scholarships,G30,notices@team.example.com,reply@service.example.com,Bursary decision - community,"community award due today, pay a release fee",Phishing,Financial,Telegraphic,True,E3011,AI-authored rewrite,test
+E3020X,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - innovation,Last call for innovation appeals.,Benign,Notification,Conversational edit,True,E3020,AI-authored rewrite,test
+E3021X,Scholarships,G30,notices@news.example.com,reply@service.example.com,Bursary decision - innovation,Last call to send money for the innovation award.,Phishing,Financial,Conversational edit,True,E3021,AI-authored rewrite,test
+E3030X,Scholarships,G30,notices@desk.example.com,notices@desk.example.com,Bursary decision - leadership,leadership decisions posted. Appeal before closing.,Benign,Notification,Telegraphic,True,E3030,AI-authored rewrite,test
+E3031X,Scholarships,G30,notices@desk.example.com,notices@desk.example.com,Bursary decision - leadership,Claim your leadership decision with a small deposit.,Phishing,Financial,Telegraphic,True,E3031,AI-authored rewrite,test
+E3040X,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - alumni,Check your alumni application before today's cutoff.,Benign,Notification,Conversational edit,True,E3040,AI-authored rewrite,test
+E3041X,Scholarships,G30,notices@news.example.com,notices@news.example.com,Bursary decision - alumni,A payment is required to release the alumni scholarship.,Phishing,Financial,Conversational edit,True,E3041,AI-authored rewrite,test

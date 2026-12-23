@@ -1,0 +1,11 @@
+# What the benchmark does and does not establish
+
+The hybrid made 8 false negatives and 0 false positives on 90 test messages. Its 82.22% phishing recall missed the 90% goal. The baseline found four more phishing messages but raised ten false alarms. The hybrid architecture was chosen for contextual explanations and tested at its validation-selected threshold. Neither model met both detection targets.
+
+Six misses involved indirect scholarship charges or deposits. Five used the same family wording. Two banking edits asked for a generic code or digits from a PIN without a recognized disclosure pattern. The model missed the action even when it recognized an incentive, threat or sensitive keyword. These errors remain in the recorded results. The next experiment should add independently authored training families, set a recall-sensitive operating point using new validation data and evaluate once on new held-out families.
+
+There are 30 template families, only five in the test split. Forty of the 90 test messages are paired rewrites. Both unfamiliar styles appear only as rewrites. An apparent improvement on edits is not proof of resilience to human editing. The corpus is synthetic English, balanced by design and too small to estimate field prevalence or real-world precision. There was no independent human labelling or authorship verification.
+
+The patterns can misinterpret quotations, multi-sentence negation, disguised text, embedded URLs, a legitimate payment request or a vague demand. Unseen flags have no learned effect. Host comparisons use exact hostnames, so legitimate third-party services may trigger an observation. Only the selected MIME body is parsed. Attachments, images, QR codes, network reputation and sender authentication are outside scope. The app does not identify the author, guarantee safety or block messages.
+
+The local database is unencrypted, shared between sessions of the same Windows user and retained until deleted. Scan inputs remain in the session until cleared or expired. Downloads and screenshots can persist on the device. Avoid real secrets. This is a classroom prototype without authentication, production hardening or a deployed semantic model.
